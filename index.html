@@ -1,549 +1,534 @@
 <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Álvaro García Sánchez | Portfolio ASIR</title>
+<meta name="description" content="Álvaro García Sánchez · Estudiante de ASIR (Dual) en CITED Jerez. Sistemas, redes y cloud. Disponible para FCT / prácticas."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#05070d; --bg2:#0a0f1c; --card:#0d1424; --card2:#111a2e;
+  --line:rgba(148,163,184,.14); --line2:rgba(148,163,184,.26);
+  --text:#e6edf7; --muted:#8b98ae; --dim:#5d6a80;
+  --cyan:#22d3ee; --green:#34d399; --violet:#a78bfa; --amber:#fbbf24;
+  --grad:linear-gradient(120deg,#22d3ee 0%,#34d399 50%,#a78bfa 100%);
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --head:"Space Grotesk","Inter",sans-serif;
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 "Inter",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.ms{font-family:"Material Symbols Outlined";font-weight:400;font-style:normal;font-size:20px;line-height:1;display:inline-block;vertical-align:middle;-webkit-font-feature-settings:"liga";font-feature-settings:"liga"}
+::selection{background:rgba(34,211,238,.3)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Álvaro García Sánchez | Portfolio ASIR</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface": "#0b1c30", "surface-dim": "#cbdbf5", "surface-card": "#FFFFFF", "border-hairline": "#E2E8F0", "terminal-badge-bg": "#F0F9FF", "tertiary-container": "#007da9", "on-primary-container": "#fdfcff", "text-muted": "#64748B", "inverse-primary": "#93ccff", "surface-container-lowest": "#ffffff", "tertiary-fixed": "#c4e7ff", "primary-fixed": "#cce5ff", "on-secondary-fixed-variant": "#004c6e", "surface-variant": "#d3e4fe", "text-primary": "#0F172A", "inverse-surface": "#213145", "surface-container": "#e5eeff", "surface-tint": "#006398", "on-secondary": "#ffffff", "inverse-on-surface": "#eaf1ff", "secondary": "#006591", "surface-canvas": "#F8FAFC", "background": "#f8f9ff", "error-container": "#ffdad6", "surface-container-low": "#eff4ff", "primary-fixed-dim": "#93ccff", "terminal-badge-border": "#BAE6FD", "tertiary": "#006387", "on-tertiary-fixed-variant": "#004c69", "on-primary-fixed-variant": "#004b73", "on-secondary-fixed": "#001e2f", "surface-container-highest": "#d3e4fe", "on-error": "#ffffff", "surface-dark": "#0B1120", "surface": "#f8f9ff", "surface-bright": "#f8f9ff", "on-secondary-container": "#004666", "secondary-container": "#39b8fd", "on-background": "#0b1c30", "on-tertiary-container": "#fcfcff", "on-primary-fixed": "#001d31", "on-surface-variant": "#3f4850", "on-tertiary-fixed": "#001e2c", "outline": "#707881", "secondary-fixed": "#c9e6ff", "border-hairline-dark": "#334155", "secondary-fixed-dim": "#89ceff", "surface-container-high": "#dce9ff", "primary-container": "#007bb9", "tertiary-fixed-dim": "#7bd0ff", "on-primary": "#ffffff", "primary": "#006194", "error": "#ba1a1a", "on-tertiary": "#ffffff", "on-error-container": "#93000a", "outline-variant": "#bfc7d2", "surface-dark-card": "#1E293B" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1.5rem", "space-2xl": "4rem", "gutter-mobile": "1rem", "space-xl": "2.5rem", "space-3xl": "6rem", "space-md": "1rem", "space-lg": "1.5rem", "margin": "2rem", "margin-mobile": "1.25rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, "fontFamily": { "headline-lg": [ "Plus Jakarta Sans" ], "display-hero": [ "Plus Jakarta Sans" ], "caption": [ "Inter" ], "display-hero-mobile": [ "Plus Jakarta Sans" ], "badge-label": [ "JetBrains Mono" ], "code-inline": [ "JetBrains Mono" ], "headline-md": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "body-lg": [ "Inter" ], "body-sm": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-lg": [ "2.25rem", { "lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "display-hero": [ "3.5rem", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "caption": [ "0.75rem", { "lineHeight": "1.4", "fontWeight": "400" } ], "display-hero-mobile": [ "2.25rem", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "badge-label": [ "0.75rem", { "lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "500" } ], "code-inline": [ "0.875rem", { "lineHeight": "1.4", "fontWeight": "500" } ], "headline-md": [ "1.5rem", { "lineHeight": "1.35", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-lg-mobile": [ "1.75rem", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-md": [ "1rem", { "lineHeight": "1.6", "fontWeight": "400" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.65", "fontWeight": "400" } ], "body-sm": [ "0.875rem", { "lineHeight": "1.5", "fontWeight": "400" } ], "headline-sm": [ "1.125rem", { "lineHeight": "1.4", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-6xl mx-auto px-gutter-mobile md:px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-text-primary leading-none">Álvaro García</span><span class="font-badge-label text-badge-label text-text-muted mt-space-xs">SysAdmin</span></div></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-headline-sm"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="sobre-mi" href="#sobre-mi">Sobre mí</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="aptitudes" href="#aptitudes">Aptitudes</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="proyectos" href="#proyectos">Proyectos &amp; Drive</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="formacion" href="#formacion">Formación</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="experiencia" href="#experiencia">Experiencia</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contacto" href="#contacto">Contacto</a></nav><div class="flex items-center gap-space-sm shrink-0"><a class="inline-flex items-center gap-space-xs whitespace-nowrap px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-headline-sm text-caption shadow-sm hover:bg-primary-container transition-all" href="CV_Alvaro_Garcia_Sanchez_2026.pdf" download="CV_Alvaro_Garcia_Sanchez_2026.pdf" title="Descargar CV de Álvaro García Sánchez (PDF)"><span class="material-symbols-outlined text-[16px]">download</span><span>Descargar CV</span></a><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-terminal-badge-bg text-secondary border border-terminal-badge-border"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-badge-label text-badge-label">Disponible FCT / Prácticas</span></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
-<!-- TOP STATUS BAR & INTRO WORKSPACE -->
-<section class="max-w-6xl mx-auto px-gutter-mobile md:px-gutter w-full pt-space-xl pb-space-2xl">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
-<!-- Left Column: Biography & Positioning -->
-<div class="lg:col-span-8 flex flex-col gap-space-md">
-<!-- Breadcrumb / Status Badge -->
-<div class="flex flex-wrap items-center gap-space-sm text-text-muted">
-<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-terminal-badge-bg text-secondary border border-terminal-badge-border font-badge-label text-badge-label">
-<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
-            SYSADMIN // ASIR (2º CICLO DUAL)
-          </span>
-<span class="font-code-inline text-code-inline text-outline">•</span>
-<span class="inline-flex items-center gap-space-xs font-badge-label text-badge-label text-text-muted">
-<span class="material-symbols-outlined text-[14px]">location_on</span>
-            Sanlúcar de Barrameda, Andalucía, España
-          </span>
-</div>
-<!-- Headline & Main Identity -->
-<h1 class="font-display-hero text-headline-lg md:text-display-hero text-text-primary tracking-tight">
-          Álvaro García Sánchez
-        </h1>
-<p class="font-headline-md text-headline-sm md:text-headline-md text-secondary font-medium leading-snug">
-          Estudiante de ASIR | Sistemas, Cloud, Ciberseguridad e Inteligencia Artificial
-        </p>
-<!-- Bio Abstract -->
-<p class="font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
-          Estudiante de Administración de Sistemas Informáticos en Red (ASIR), con interés en la administración de sistemas, redes, Linux, Cloud Computing, ciberseguridad e inteligencia artificial. Mi objetivo es construir una carrera profesional en el sector IT, especializándome en infraestructuras tecnológicas, servicios cloud y automatización, explorando también la aplicación de la IA en la administración y optimización de sistemas. Con una mentalidad práctica y orientada al aprendizaje continuo, busco desarrollar las competencias necesarias para diseñar, desplegar y mantener infraestructuras informáticas seguras, eficientes y escalables, evolucionando hacia áreas como Cloud Engineering, DevOps y automatización inteligente.
-        </p>
-<!-- CTA & Quick Contacts (Strictly Email & LinkedIn) -->
-<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
-<a class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-headline-sm text-body-sm shadow-sm hover:bg-primary-container transition-all" href="https://mail.google.com/mail/?view=cm&fs=1&to=alvarogprod@gmail.com" rel="noreferrer" target="_blank" title="Escribir a alvarogprod@gmail.com vía Gmail">
-<span class="material-symbols-outlined text-[18px]">mail</span>
-<span>alvarogprod@gmail.com</span>
-</a>
-<button id="copy-email-hero" data-email="alvarogprod@gmail.com" title="Copiar email" class="inline-flex items-center gap-space-xs px-space-sm py-space-sm rounded-lg bg-surface-container-lowest text-text-muted font-headline-sm text-body-sm border border-border-hairline shadow-sm hover:text-text-primary transition-all">
-<span class="material-symbols-outlined text-[18px]">content_copy</span>
-</button>
-<a class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-surface-container-lowest text-text-primary font-headline-sm text-body-sm border border-border-hairline shadow-sm hover:bg-surface-container-low transition-all" href="https://www.linkedin.com/in/alvaro-garcia-sanchez" rel="noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[18px]">contact_page</span>
-<span>LinkedIn Profile</span>
-<span class="material-symbols-outlined text-[14px] text-text-muted">north_east</span>
-</a>
-<a class="inline-flex items-center gap-space-xs font-headline-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#proyectos">
-<span>Explorar Proyectos y Drive</span>
-<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
-</a>
-</div>
-</div>
-<!-- Right Column: Photo & System Terminal Snapshot -->
-<div class="lg:col-span-4 w-full flex flex-col gap-space-md">
-<div class="rounded-xl overflow-hidden border border-border-hairline shadow-md bg-surface-card">
-<img src="foto-cv.jpg" alt="Foto de Álvaro García Sánchez" class="w-full h-auto object-cover" loading="lazy"/>
-</div>
-<div class="rounded-xl bg-surface-dark text-on-primary-container p-space-md shadow-md border border-border-hairline-dark flex flex-col font-code-inline text-caption">
-<!-- Terminal Header -->
-<div class="flex items-center justify-between pb-space-sm border-b border-border-hairline-dark/60 mb-space-sm">
-<div class="flex items-center gap-space-xs">
-<span class="w-2.5 h-2.5 rounded-full bg-error inline-block"></span>
-<span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block"></span>
-<span class="w-2.5 h-2.5 rounded-full bg-primary-fixed-dim inline-block"></span>
-</div>
-<span class="font-badge-label text-badge-label text-text-muted">alvaro@asir-node:~$</span>
-</div>
-<!-- Terminal Content -->
-<div class="space-y-space-xs font-code-inline text-caption">
-<div class="text-secondary-fixed">
-<span class="text-terminal-badge-border">$</span> whoami --status
-            </div>
-<div class="text-surface-dim pl-space-xs">
-              » Perfil: Estudiante de ASIR · Sistemas &amp; Redes<br/>
-              » Disponibilidad: FCT / Prácticas Duales
-            </div>
-<div class="text-secondary-fixed pt-space-xs">
-<span class="text-terminal-badge-border">$</span> systemctl is-active infrastructure.service
-            </div>
-<div class="text-primary-fixed flex items-center gap-space-xs pl-space-xs">
-<span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
-<span>active (running) - Uptime 100%</span>
-</div>
-<!-- Bloque CV integrado en la terminal: comando + QR + enlaces de ver/descargar -->
-<div class="text-secondary-fixed pt-space-xs">
-<span class="text-terminal-badge-border">$</span> cv --export qrcode
-</div>
-<div class="flex items-center gap-space-sm pl-space-xs">
-<a class="shrink-0 rounded-md bg-white p-1 border border-terminal-badge-border hover:border-secondary transition-colors" href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer" title="Ver el CV en el navegador">
-<img alt="Código QR para ver y descargar el CV de Álvaro García Sánchez" class="w-20 h-20 object-contain" loading="lazy" src="qr-code-github.png"/>
-</a>
-<div class="flex flex-col gap-1.5 min-w-0">
-<a class="text-primary-fixed hover:text-secondary-fixed transition-colors hover:underline underline-offset-2" href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer" title="Ver el CV en el navegador">» Ver CV (PDF)</a>
-<a class="text-primary-fixed hover:text-secondary-fixed transition-colors hover:underline underline-offset-2" href="CV_Alvaro_Garcia_Sanchez_2026.pdf" download="CV_Alvaro_Garcia_Sanchez_2026.pdf" title="Descargar el CV (PDF)">» Descargar CV</a>
-<span class="text-surface-dim text-[11px] opacity-80">Escanea el QR desde el móvil</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
+/* Fondo: rejilla + brillos */
+.bg-fx{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(600px 400px at 85% -5%,rgba(34,211,238,.16),transparent 70%),
+    radial-gradient(500px 400px at -5% 30%,rgba(167,139,250,.12),transparent 70%),
+    radial-gradient(500px 300px at 60% 110%,rgba(52,211,153,.10),transparent 70%),
+    var(--bg)}
+.bg-fx::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.35;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
+
+/* Navbar */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(5,7,13,.78);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-weight:700;font-size:15px}
+.logo-box{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--grad);color:#05070d;font-size:13px}
+.logo small{display:block;color:var(--muted);font-weight:400;font-size:11px}
+.nav-links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.nav-links a{position:relative;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--text)}
+.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--grad)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:11px;font:600 14px/1 "Inter",sans-serif;border:1px solid var(--line2);background:rgba(255,255,255,.03);color:var(--text);cursor:pointer;transition:transform .2s,border-color .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);border-color:rgba(34,211,238,.5);background:rgba(34,211,238,.06)}
+.btn .ms{font-size:18px}
+.btn-primary{background:var(--grad);color:#04121a;border:0;box-shadow:0 8px 30px -8px rgba(34,211,238,.55)}
+.btn-primary:hover{background:var(--grad);box-shadow:0 12px 36px -8px rgba(34,211,238,.75)}
+.btn-sm{padding:9px 14px;font-size:13px}
+
+/* Hero */
+.hero{padding:136px 0 72px;min-height:100vh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.08);color:var(--green);font:500 12.5px var(--mono);letter-spacing:.02em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}80%,100%{box-shadow:0 0 0 10px rgba(52,211,153,0)}}
+.hero h1{font:700 clamp(44px,7vw,82px)/1.02 var(--head);letter-spacing:-.035em;margin:22px 0 18px}
+.role{font:500 clamp(17px,2.1vw,22px)/1.4 var(--mono);color:var(--muted);min-height:1.5em}
+.role .typed{color:var(--cyan)}
+.caret{display:inline-block;width:10px;height:1.1em;margin-left:3px;vertical-align:-3px;background:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.bio{max-width:560px;margin:22px 0 30px;color:#b4c0d3;font-size:17px}
+.bio strong{color:var(--text);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.fact b{display:block;font:700 26px/1 var(--head);margin-bottom:6px}
+.fact span{font-size:13px;color:var(--muted)}
+
+.hero-side{position:relative}
+.photo{position:relative;width:62%;margin:0 0 -64px auto;z-index:1;border-radius:22px;padding:3px;background:var(--grad);box-shadow:0 30px 80px -20px rgba(34,211,238,.35)}
+.photo img{border-radius:19px;aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(1.05)}
+.term{position:relative;z-index:2;width:88%;border-radius:var(--r);background:rgba(10,15,28,.92);backdrop-filter:blur(10px);border:1px solid var(--line2);box-shadow:0 30px 60px -20px rgba(0,0,0,.8);font:13px/1.7 var(--mono);overflow:hidden}
+.term-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.term-bar i:nth-child(2){background:#febc2e}.term-bar i:nth-child(3){background:#28c840}
+.term-bar span{margin-left:auto;color:var(--dim);font-size:11.5px}
+.term-body{padding:14px 16px 16px;min-height:208px}
+.term .p{color:var(--green)}.term .c{color:var(--text)}.term .o{color:var(--muted);padding-left:14px}
+.term .o b{color:var(--cyan);font-weight:500}
+.term-qr{display:flex;gap:14px;align-items:center;padding-left:14px;margin-top:6px;opacity:0;transition:opacity .5s}
+.term-qr.show{opacity:1}
+.term-qr img{width:76px;height:76px;border-radius:8px;background:#fff;padding:4px}
+.term-qr a{display:block;color:var(--cyan)}
+.term-qr a:hover{text-decoration:underline}
+.term-qr small{color:var(--dim);font-size:11px}
+
+/* Secciones */
+section{padding:96px 0}
+.eyebrow{font:500 12.5px var(--mono);color:var(--cyan);letter-spacing:.12em;text-transform:uppercase}
+.eyebrow::before{content:"// ";color:var(--dim)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:44px}
+h2{font:700 clamp(30px,4vw,44px)/1.1 var(--head);letter-spacing:-.025em;margin-top:10px}
+.sec-head p{color:var(--muted);max-width:420px;font-size:15px}
+.card{background:linear-gradient(180deg,rgba(17,26,46,.75),rgba(13,20,36,.75));border:1px solid var(--line);border-radius:var(--r);transition:border-color .25s,transform .25s,box-shadow .25s}
+.card:hover{border-color:rgba(34,211,238,.35);transform:translateY(-3px);box-shadow:0 20px 50px -25px rgba(34,211,238,.35)}
+
+/* Stack */
+.stack{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sk{padding:24px}
+.sk-ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;background:rgba(34,211,238,.1);color:var(--cyan);border:1px solid rgba(34,211,238,.25)}
+.sk:nth-child(2) .sk-ic{color:var(--green);background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.25)}
+.sk:nth-child(3) .sk-ic{color:var(--violet);background:rgba(167,139,250,.1);border-color:rgba(167,139,250,.25)}
+.sk:nth-child(4) .sk-ic{color:var(--amber);background:rgba(251,191,36,.1);border-color:rgba(251,191,36,.25)}
+.sk h3{font:600 18px var(--head);margin-bottom:6px}
+.sk p{color:var(--muted);font-size:14px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font:500 12px var(--mono);padding:5px 10px;border-radius:7px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:#c7d2e3}
+.chip.hl{border-color:rgba(167,139,250,.45);color:#d8ccff;background:rgba(167,139,250,.1)}
+.strip{margin-top:16px;display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.highlight{padding:26px;display:flex;gap:20px;align-items:center;position:relative;overflow:hidden}
+.highlight::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 160px at 0% 50%,rgba(167,139,250,.18),transparent 70%);pointer-events:none}
+.hl-ic{flex-shrink:0;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#a78bfa,#22d3ee);color:#05070d}
+.hl-ic .ms{font-size:28px}
+.highlight h3{font:600 19px var(--head)}
+.highlight p{color:var(--muted);font-size:14px}
+.tag{display:inline-block;font:500 11px var(--mono);padding:3px 8px;border-radius:6px;background:rgba(167,139,250,.14);color:var(--violet);margin-bottom:6px;letter-spacing:.04em}
+.langs{padding:22px 26px}
+.langs h3{font:600 15px var(--head);margin-bottom:12px;color:var(--muted)}
+.lang{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.lang:last-child{border:0}
+.lang span:last-child{font:500 12.5px var(--mono);color:var(--cyan)}
+
+/* Proyectos */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:28px}
+.filter-btn{font:500 13px "Inter",sans-serif;padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s}
+.filter-btn:hover{color:var(--text);border-color:var(--line2)}
+.filter-btn.active{background:var(--text);color:var(--bg);border-color:var(--text)}
+.search{margin-left:auto;position:relative}
+.search .ms{position:absolute;left:11px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--dim)}
+.search input{width:230px;padding:9px 12px 9px 36px;border-radius:9px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--text);font:13px "Inter",sans-serif;outline:none}
+.search input:focus{border-color:rgba(34,211,238,.5)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project-card{padding:24px;display:flex;flex-direction:column}
+.project-card.hidden{display:none}
+.pc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:8px}
+.badge{font:500 11px var(--mono);padding:4px 9px;border-radius:6px;background:rgba(34,211,238,.1);color:var(--cyan);border:1px solid rgba(34,211,238,.25);letter-spacing:.03em}
+.pc-date{font-size:12px;color:var(--dim)}
+.project-card h3{font:600 18px/1.3 var(--head);margin-bottom:8px}
+.project-card p{color:var(--muted);font-size:14px;margin-bottom:16px;flex:1}
+.pc-foot{display:flex;justify-content:space-between;align-items:center;padding-top:14px;margin-top:16px;border-top:1px solid var(--line)}
+.pc-foot button{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--cyan);font:600 13px "Inter",sans-serif;cursor:pointer}
+.pc-foot a{color:var(--dim)}.pc-foot a:hover{color:var(--cyan)}
+.state{grid-column:1/-1;padding:40px;text-align:center;border:1px dashed var(--line2);border-radius:var(--r);color:var(--muted)}
+.state .ms{font-size:34px;color:var(--cyan);margin-bottom:10px}
+.state b{display:block;color:var(--text);font:600 18px var(--head);margin-bottom:4px}
+.state.hidden,.hidden{display:none!important}
+.state.error{border-color:rgba(248,113,113,.4);color:#fca5a5}
+.state.error button{margin-top:12px}
+
+/* Trayectoria */
+.tl-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px}
+.tl-col h3.col-title{font:600 14px var(--mono);color:var(--muted);display:flex;align-items:center;gap:8px;margin-bottom:20px;text-transform:uppercase;letter-spacing:.08em}
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--cyan),var(--violet) 60%,transparent)}
+.ti{position:relative;margin-bottom:16px;padding:20px 22px}
+.ti::before{content:"";position:absolute;left:-27px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--dim)}
+.ti.now::before{border-color:var(--cyan);background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+.ti.ai::before{border-color:var(--violet);background:var(--violet);box-shadow:0 0 14px var(--violet)}
+.ti-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.ti h4{font:600 17px/1.3 var(--head)}
+.ti .when{font:500 12px var(--mono);color:var(--cyan);white-space:nowrap}
+.ti .when.old{color:var(--dim)}
+.ti .where{font-size:13.5px;color:#b4c0d3;margin:3px 0 6px}
+.ti p{font-size:14px;color:var(--muted)}
+.job{padding:26px}
+.job-head{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.job-ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3);color:var(--amber)}
+.job h4{font:600 19px var(--head)}
+.job .where{font-size:13.5px;color:var(--muted)}
+.job ul{list-style:none;display:grid;gap:12px;margin-top:4px}
+.job li{display:flex;gap:12px;font-size:14px;color:#b4c0d3}
+.job li .ms{color:var(--green);font-size:19px;margin-top:1px}
+.job li b{color:var(--text);font-weight:600}
+.note{margin-top:16px;font:12.5px/1.6 var(--mono);color:var(--dim);padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.02);border:1px solid var(--line)}
+.note span{color:var(--green)}
+
+/* Contacto */
+.cta{position:relative;overflow:hidden;padding:64px 56px;border-radius:24px;border:1px solid var(--line2);background:linear-gradient(135deg,rgba(17,26,46,.95),rgba(8,12,22,.95))}
+.cta::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.28),transparent 65%);pointer-events:none}
+.cta::after{content:"";position:absolute;width:420px;height:420px;right:120px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.22),transparent 65%);pointer-events:none}
+.cta>*{position:relative;z-index:1}
+.cta h2{max-width:720px;font-size:clamp(30px,4.4vw,50px)}
+.cta p{max-width:560px;color:#b4c0d3;margin:16px 0 30px;font-size:17px}
+.cta-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:20px;font:13px var(--mono);color:var(--muted)}
+.cta-meta span{display:flex;align-items:center;gap:6px}
+.cta-meta .ms{font-size:17px;color:var(--cyan)}
+
+footer{padding:36px 0 44px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot a:hover{color:var(--cyan)}
+.foot .links{display:flex;gap:20px}
+
+/* Modal PDF */
+#drive-pdf-modal{position:fixed;inset:0;z-index:100;background:rgba(2,4,8,.75);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px}
+#drive-pdf-modal.hidden{display:none!important}
+.modal{width:100%;max-width:960px;height:90vh;display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:var(--bg2);border:1px solid var(--line2)}
+.modal-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.modal-bar h4{font:600 15px var(--head)}
+.modal-bar small{display:block;font:11.5px var(--mono);color:var(--dim)}
+.modal-body{flex:1;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:12px}
+.modal-body p{color:var(--muted);font-size:14px}
+.modal-body iframe{width:100%;flex:1;min-height:60vh;border:0;border-radius:10px;background:#000}
+.icon-btn{background:none;border:0;color:var(--muted);cursor:pointer;padding:6px;border-radius:8px}
+.icon-btn:hover{color:var(--text);background:rgba(255,255,255,.06)}
+
+/* Animación de aparición */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+@media (max-width:1000px){
+  .hero-grid,.tl-grid,.strip{grid-template-columns:1fr}
+  .hero-side{max-width:460px}
+  .stack,.projects{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+}
+@media (max-width:620px){
+  .wrap{padding:0 18px}
+  .stack,.projects{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .cta{padding:40px 24px}
+  .search{margin-left:0;width:100%}.search input{width:100%}
+  .nav .btn span.lbl{display:none}
+  .facts{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bg-fx"></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="logo" href="#inicio"><span class="logo-box">AGS</span><span>Álvaro García<small>~/asir</small></span></a>
+    <nav class="nav-links">
+      <a href="#stack">Stack</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="CV_Alvaro_Garcia_Sanchez_2026.pdf" download="CV_Alvaro_Garcia_Sanchez_2026.pdf"><span class="ms">download</span><span class="lbl">Descargar CV</span></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="status reveal"><span class="dot"></span>Disponible para FCT / prácticas · Dual</span>
+      <h1 class="reveal d1">Álvaro<br/><span class="grad">García Sánchez</span></h1>
+      <p class="role reveal d2">&gt; <span class="typed" id="typed"></span><span class="caret"></span></p>
+      <p class="bio reveal d2">Estudiante de <strong>ASIR</strong> en modalidad dual. Me estoy formando en <strong>sistemas, redes y cloud</strong>, y uso la <strong>IA</strong> para automatizar y aprender más rápido. Vengo de 3 años en logística en Amazon: disciplina, métricas y trabajo bajo presión.</p>
+      <div class="ctas reveal d3">
+        <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=alvarogprod@gmail.com" target="_blank" rel="noreferrer"><span class="ms">mail</span>Contactar</a>
+        <a class="btn" href="https://www.linkedin.com/in/alvaro-garcia-sanchez" target="_blank" rel="noreferrer"><span class="ms">work</span>LinkedIn</a>
+        <a class="btn" href="https://github.com/AlvaroG-Code" target="_blank" rel="noreferrer"><span class="ms">code</span>GitHub</a>
+      </div>
+      <div class="facts reveal d3">
+        <div class="fact"><b class="grad">ASIR</b><span>1º curso · CITED Jerez</span></div>
+        <div class="fact"><b>3 años</b><span>experiencia en Amazon</span></div>
+        <div class="fact"><b>2 CFGS/M</b><span>Imagen y Sonido</span></div>
+      </div>
+    </div>
+
+    <div class="hero-side reveal d2">
+      <div class="photo"><img src="foto-cv.jpg" alt="Foto de Álvaro García Sánchez"/></div>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>alvaro@ags-asir:~</span></div>
+        <div class="term-body" id="term"></div>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- SECCIÓN APTITUDES & STACK TÉCNICO -->
-<section class="w-full bg-surface-container-low py-space-2xl" id="aptitudes">
-<div class="max-w-6xl mx-auto px-gutter-mobile md:px-gutter">
-<!-- Section Header -->
-<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-sm">
-<div>
-<span class="font-badge-label text-badge-label text-secondary tracking-widest uppercase">01 // MATRIZ TÉCNICA</span>
-<h2 class="font-headline-lg text-headline-lg text-text-primary mt-space-xs">Aptitudes &amp; Competencias de Infraestructura</h2>
-</div>
-<p class="font-body-sm text-body-sm text-text-muted max-w-md">
-          Capacidades operativas probadas en talleres de laboratorio, simulaciones de topología empresarial y administración de servicios reales.
-        </p>
-</div>
-<!-- Skills Bento Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
-<!-- Skill 1: Linux -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">terminal</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Linux Servers</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Administración avanzada de distribuciones Debian, Ubuntu Server y RHEL. Control granular de permisos ACL, gestión de servicios con systemd y scripting.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Debian</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Ubuntu</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Bash</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">systemd</span>
-</div>
-</div>
-<!-- Skill 2: Windows Server -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">domain</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Windows Server</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Implementación y despliegue de entornos Active Directory Domain Services, bosque de usuarios, directivas GPO de seguridad corporativa, DNS y DHCP.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Active Directory</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">GPOs</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">DNS/DHCP</span>
-</div>
-</div>
-<!-- Skill 3: Redes & Conectividad -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">hub</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Redes &amp; Conmutación</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Arquitecturas en Cisco Packet Tracer, segmentación por VLANs (802.1Q), subnetting estructurado IPv4/IPv6, enrutamiento estático/dinámico y firewalling.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Packet Tracer</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">VLAN</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">IPv4/v6</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">OSPF</span>
-</div>
-</div>
-<!-- Skill 4: Virtualización & Cloud -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">deployed_code</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Virtualización &amp; Containers</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Aislamiento y densidad de servicios mediante hipervisores Type-1 y Type-2: Proxmox VE, VMware ESXi/Workstation, contenedores Docker y microentornos LXC.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Proxmox</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Docker</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">LXC</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">VMware</span>
-</div>
-</div>
-<!-- Skill 5: Bases de Datos -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">database</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Gestión de Bases de Datos</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Diseño relacional entidad-relación, normalización (1NF a 3NF), consultas SQL complejas, creación de usuarios, privilegios y políticas de copias mysqldump.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">MariaDB</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">MySQL</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">DML/DDL</span>
-</div>
-</div>
-<!-- Skill 6: Mantenimiento y Backups -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">security</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">SysAdmin &amp; Backups</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Políticas de respaldo programado (Rsnapshot/Rsync), monitorización de consumo y memoria, rotación de logs (logrotate) y auditorías de integridad.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Cron</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Rsync</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Logs</span>
-</div>
-</div>
-<!-- Skill 7: IA aplicada a SysAdmin -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">smart_toy</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Inteligencia Artificial</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Uso metódico de LLMs y asistentes de código para validación de sintaxis en scripts, optimización de expresiones regulares y diagnóstico acelerado de errores.
-            </p>
-</div>
-<div class="flex flex-wrap gap-space-xs pt-space-xs border-t border-surface-container">
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Prompting IT</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Bash Assist</span>
-<span class="px-space-xs py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">Troubleshooting</span>
-</div>
-</div>
-<!-- Skill 8: Idiomas & Comunicación -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm hover:border-terminal-badge-border transition-all flex flex-col justify-between">
-<div>
-<div class="w-10 h-10 rounded-lg bg-terminal-badge-bg text-secondary flex items-center justify-center mb-space-md">
-<span class="material-symbols-outlined text-[24px]">translate</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Idiomas &amp; Comunicación</h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-              Capacidad técnica fluida para lectura de manuales técnicos RFC, documentación y entornos internacionales multiculturales.
-            </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-space-xs border-t border-surface-container">
-<div class="flex justify-between items-center text-caption font-badge-label">
-<span class="text-text-primary">Español</span>
-<span class="text-secondary">Nativo</span>
-</div>
-<div class="flex justify-between items-center text-caption font-badge-label">
-<span class="text-text-primary">Inglés</span>
-<span class="text-secondary">Competencia Profesional</span>
-</div>
-<div class="flex justify-between items-center text-caption font-badge-label">
-<span class="text-text-primary">Japonés</span>
-<span class="text-text-muted">Básico - Medio (A2/B1)</span>
-</div>
-</div>
-</div>
-</div>
-</div>
+
+<!-- STACK -->
+<section id="stack">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">01 · stack</span><h2>Lo que estoy <span class="grad">aprendiendo</span></h2></div>
+      <p>Herramientas que uso en clase de ASIR y en mis proyectos personales. Nivel inicial, aprendiendo cada semana.</p>
+    </div>
+    <div class="stack">
+      <div class="card sk reveal">
+        <div class="sk-ic"><span class="ms">terminal</span></div>
+        <h3>Sistemas</h3>
+        <p>Instalación y uso de sistemas operativos y máquinas virtuales.</p>
+        <div class="chips"><span class="chip">Linux</span><span class="chip">Ubuntu</span><span class="chip">Windows</span><span class="chip">VirtualBox</span><span class="chip">WSL</span></div>
+      </div>
+      <div class="card sk reveal d1">
+        <div class="sk-ic"><span class="ms">lan</span></div>
+        <h3>Redes</h3>
+        <p>Fundamentos de redes y simulación de topologías.</p>
+        <div class="chips"><span class="chip">TCP/IP</span><span class="chip">Subnetting</span><span class="chip">Packet Tracer</span></div>
+      </div>
+      <div class="card sk reveal d2">
+        <div class="sk-ic"><span class="ms">code</span></div>
+        <h3>Web &amp; código</h3>
+        <p>Webs propias como esta, versionadas y publicadas en GitHub.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Git</span><span class="chip">GitHub Pages</span></div>
+      </div>
+      <div class="card sk reveal d3">
+        <div class="sk-ic"><span class="ms">database</span></div>
+        <h3>Datos</h3>
+        <p>Bases de datos relacionales y consultas básicas.</p>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">MySQL</span><span class="chip">Workbench</span></div>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="card highlight reveal">
+        <div class="hl-ic"><span class="ms">smart_toy</span></div>
+        <div>
+          <span class="tag">CURSO · DIC 2026</span>
+          <h3>Claude Code · IA para desarrollo</h3>
+          <p>Uso de agentes de IA para programar, automatizar tareas y documentar proyectos desde la terminal.</p>
+        </div>
+      </div>
+      <div class="card langs reveal d1">
+        <h3>Idiomas</h3>
+        <div class="lang"><span>Español</span><span>Nativo</span></div>
+        <div class="lang"><span>Inglés</span><span>Competencia profesional</span></div>
+        <div class="lang"><span>Japonés</span><span>A2 / B1</span></div>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- SECCIÓN PROYECTOS, ACTIVIDADES DE CLASE & INTEGRACIÓN DRIVE -->
-<section class="w-full py-space-3xl" id="proyectos">
-<div class="max-w-6xl mx-auto px-gutter-mobile md:px-gutter">
-<!-- Section Header with Drive Sync Callout Banner -->
-<div class="flex flex-col gap-space-md mb-space-xl">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
-<div>
-<span class="font-badge-label text-badge-label text-secondary tracking-widest uppercase">02 // BANCO DE PRÁCTICAS &amp; DRIVE</span>
-<h2 class="font-headline-lg text-headline-lg text-text-primary mt-space-xs">Proyectos &amp; Documentación Técnica</h2>
-</div>
-<span class="font-badge-label text-badge-label text-text-muted">
-<span class="inline-block w-2 h-2 rounded-full bg-secondary mr-1"></span>
-            <span id="projects-count-label">Cargando proyectos desde Drive…</span>
-          </span>
-</div>
-<!-- Filter Tabs & Search Bar -->
-<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md pt-space-xs">
-<!-- Filter Buttons -->
-<div class="flex items-center gap-space-xs overflow-x-auto pb-1" id="filter-container">
-<button class="filter-btn px-space-md py-space-xs rounded-lg font-headline-sm text-caption transition-all bg-primary text-on-primary" data-category="all">
-              Todos (<span id="projects-count-num">…</span>)
-            </button>
-<button class="filter-btn px-space-md py-space-xs rounded-lg font-headline-sm text-caption transition-all bg-surface-card text-text-muted hover:text-text-primary border border-border-hairline" data-category="linux">
-              Linux &amp; Servidores
-            </button>
-<button class="filter-btn px-space-md py-space-xs rounded-lg font-headline-sm text-caption transition-all bg-surface-card text-text-muted hover:text-text-primary border border-border-hairline" data-category="redes">
-              Redes &amp; Packet Tracer
-            </button>
-<button class="filter-btn px-space-md py-space-xs rounded-lg font-headline-sm text-caption transition-all bg-surface-card text-text-muted hover:text-text-primary border border-border-hairline" data-category="windows">
-              Windows Server &amp; AD
-            </button>
-<button class="filter-btn px-space-md py-space-xs rounded-lg font-headline-sm text-caption transition-all bg-surface-card text-text-muted hover:text-text-primary border border-border-hairline" data-category="scripts">
-              Scripts &amp; Automatización
-            </button>
-<button class="filter-btn px-space-md py-space-xs rounded-lg font-headline-sm text-caption transition-all bg-surface-card text-text-muted hover:text-text-primary border border-border-hairline" data-category="bd">
-              Bases de Datos
-            </button>
-</div>
-<!-- Keyword Search Input -->
-<div class="relative w-full md:w-64 shrink-0">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-muted text-[18px]">search</span>
-<input class="w-full pl-9 pr-3 py-1.5 rounded-lg bg-surface-card border border-border-hairline font-body-sm text-caption text-text-primary placeholder:text-text-muted focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all" id="project-search" placeholder="Filtrar por tecnología..." type="text"/>
-</div>
-</div>
-</div>
-<!-- Projects Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="projects-grid">
-<!-- Render dinámico desde Google Sheets CSV -->
-<div id="projects-loading" class="col-span-full rounded-xl bg-surface-card border border-border-hairline p-space-lg text-center font-body-sm text-body-sm text-text-muted">Cargando proyectos desde Google Drive…</div>
-<div id="projects-empty" class="hidden col-span-full rounded-xl bg-terminal-badge-bg border border-terminal-badge-border p-space-xl text-center">
-<p class="font-headline-sm text-body-sm text-text-primary font-semibold mb-1">Aún no hay proyectos publicados</p>
-<p class="font-body-sm text-body-sm text-text-muted mb-3">Sube tus PDFs a la carpeta de Drive, compártelos como “Cualquier persona con el enlace”, y añade una fila en tu Google Sheet con columnas:<br/><code>titulo, categoria, descripcion, tags, drive_id</code><br/>Sin Google también vale: edita <code>proyectos.json</code> o <code>LOCAL_PROJECTS</code> en el propio <code>index.html</code> (mismo formato, sin servidor).</p>
-<a class="inline-flex items-center gap-1 font-headline-sm text-caption text-secondary hover:text-primary" target="_blank" rel="noreferrer" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_iZCiWNH_De0JAftiMXvnWhXZZPlIouY0EHOEFeNWL3V1p4zVqgZuzjymAQ-R6ukzr3lhXpCo-hhm/pubhtml"><span class="material-symbols-outlined text-[16px]">open_in_new</span><span>Abrir Google Sheet publicado</span></a>
-</div>
-<div id="projects-error" class="hidden col-span-full rounded-xl bg-error-container border border-error p-space-lg text-center font-body-sm text-body-sm text-on-error-container"></div>
-</div>
-</div>
-</div>
+
+<!-- PROYECTOS (Google Drive) -->
+<section id="proyectos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">02 · proyectos</span><h2>Prácticas &amp; <span class="grad">documentación</span></h2></div>
+      <p class="mono" style="font-size:13px"><span class="dot" style="display:inline-block;margin-right:8px"></span><span id="projects-count-label">Cargando proyectos…</span></p>
+    </div>
+    <div class="filters reveal" id="filter-container">
+      <button class="filter-btn active" data-category="all">Todos (<span id="projects-count-num">…</span>)</button>
+      <button class="filter-btn" data-category="linux">Linux</button>
+      <button class="filter-btn" data-category="redes">Redes</button>
+      <button class="filter-btn" data-category="windows">Windows</button>
+      <button class="filter-btn" data-category="scripts">Scripts</button>
+      <button class="filter-btn" data-category="bd">Bases de datos</button>
+      <div class="search"><span class="ms">search</span><input id="project-search" type="text" placeholder="Filtrar por tecnología…"/></div>
+    </div>
+    <div class="projects" id="projects-grid">
+      <div class="state" id="projects-loading"><span class="ms">sync</span><b>Cargando…</b>Leyendo las prácticas desde Google Drive.</div>
+      <div class="state hidden" id="projects-empty"><span class="ms">construction</span><b>Primeras prácticas en camino</b>Aquí iré publicando las memorias técnicas de ASIR en PDF a lo largo del curso.</div>
+      <div class="state error hidden" id="projects-error"></div>
+    </div>
+  </div>
 </section>
-<!-- FORMACIÓN ACADÉMICA & EXPERIENCIA PREVIA (SPLIT GRID) -->
-<section class="w-full bg-surface-container-low py-space-3xl" id="formacion">
-<div class="max-w-6xl mx-auto px-gutter-mobile md:px-gutter">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
-<!-- Columna Izquierda: Formación Académica -->
-<div class="lg:col-span-7 flex flex-col gap-space-lg">
-<div>
-<span class="font-badge-label text-badge-label text-secondary tracking-widest uppercase">03 // TRAYECTORIA ACADÉMICA</span>
-<h2 class="font-headline-lg text-headline-lg text-text-primary mt-space-xs">Formación &amp; Estudios</h2>
-<p class="font-body-sm text-body-sm text-text-muted mt-space-xs">
-              Especialización técnica formal complementada con competencias sólidas en documentación y medios técnicos.
-            </p>
-</div>
-<div class="space-y-space-md">
-<!-- ASIR CITED -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm relative pl-space-xl">
-<div class="absolute left-4 top-6 w-2 h-2 rounded-full bg-secondary"></div>
-<div class="flex flex-wrap items-baseline justify-between gap-space-xs mb-space-xs">
-<h3 class="font-headline-sm text-headline-sm text-text-primary font-semibold">
-                  CFGS Administración de Sistemas Informáticos en Red (ASIR) — Cursando
-                </h3>
-<span class="font-badge-label text-badge-label text-secondary">2026 - 2028</span>
-</div>
-<p class="font-body-sm text-body-sm font-medium text-text-primary mb-space-xs">
-                CITED · Modalidad Dual (Jerez de la Frontera, Cádiz)
-              </p>
-<p class="font-body-sm text-body-sm text-text-muted">
-                Formación avanzada con inmersión práctica en administración de sistemas, diseño y mantenimiento de redes, despliegue de servidores Linux y Windows Server, ciberseguridad básica y seguridad perimetral, administración de gestores de bases de datos y desarrollo de proyectos integradores en empresas del sector.
-              </p>
-</div>
-<!-- Formación Previa Imagen & Sonido -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm relative pl-space-xl">
-<div class="absolute left-4 top-6 w-2 h-2 rounded-full bg-outline"></div>
-<div class="flex flex-wrap items-baseline justify-between gap-space-xs mb-space-xs">
-<h3 class="font-headline-sm text-headline-sm text-text-primary font-semibold">
-                  CFGS Iluminación, captación y tratamiento de imagen
-                </h3>
-<span class="font-badge-label text-badge-label text-text-muted">Finalizado</span>
-</div>
-<p class="font-body-sm text-body-sm font-medium text-text-primary mb-space-xs">
-                IES La Granja - Imagen y Sonido
-              </p>
-<p class="font-body-sm text-body-sm text-text-muted">
-                Formación en diseño y edición de imagen y vídeo, captación con cámara e iluminación y producción audiovisual completa, del rodaje a la entrega final.
-              </p>
-</div>
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm relative pl-space-xl">
-<div class="absolute left-4 top-6 w-2 h-2 rounded-full bg-outline"></div>
-<div class="flex flex-wrap items-baseline justify-between gap-space-xs mb-space-xs">
-<h3 class="font-headline-sm text-headline-sm text-text-primary font-semibold">
-                  CFGM Laboratorio de imagen
-                </h3>
-<span class="font-badge-label text-badge-label text-text-muted">Finalizado</span>
-</div>
-<p class="font-body-sm text-body-sm font-medium text-text-primary mb-space-xs">
-                IES La Granja - Imagen y Sonido
-              </p>
-<p class="font-body-sm text-body-sm text-text-muted">
-                Formación como fotógrafo: captación fotográfica, edición y retoque de fotografías y diseño de imágenes, con procedimientos de laboratorio y control de calidad.
-              </p>
-</div>
-</div>
-</div>
-<!-- Columna Derecha: Experiencia Previa & Competencias Transferibles -->
-<div class="lg:col-span-5 flex flex-col gap-space-lg" id="experiencia">
-<div>
-<span class="font-badge-label text-badge-label text-secondary tracking-widest uppercase">04 // TRAYECTORIA OPERATIVA</span>
-<h2 class="font-headline-lg text-headline-lg text-text-primary mt-space-xs">Experiencia Laboral</h2>
-<p class="font-body-sm text-body-sm text-text-muted mt-space-xs">
-              Valores y destrezas prácticas transferibles directamente al entorno de infraestructuras IT críticas.
-            </p>
-</div>
-<!-- Amazon Experience Card -->
-<div class="bg-surface-card rounded-xl p-space-lg border border-border-hairline shadow-sm flex flex-col justify-between h-full">
-<div>
-<div class="flex items-center justify-between mb-space-sm">
-<span class="inline-flex items-center gap-1 font-badge-label text-caption px-2 py-0.5 rounded bg-terminal-badge-bg text-secondary border border-terminal-badge-border">
-                  LOGÍSTICA &amp; OPERACIONES CRÍTICAS
-                </span>
-<span class="font-badge-label text-badge-label text-text-muted">3 Años de Trayectoria</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">
-                Operador Logístico (Amazon)
-              </h3>
-<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
-                Experiencia consolidada en un ecosistema guiado por métricas exigentes, procesos estandarizados y tolerancias mínimas a fallo. Resolución y gestión de problemas en planta y control de inventario.
-              </p>
-<!-- Competencias transferibles en lista estructurada -->
-<div class="space-y-space-sm pt-space-xs border-t border-surface-container">
-<div class="flex items-start gap-space-sm">
-<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">verified</span>
-<div>
-<span class="font-headline-sm text-body-sm text-text-primary block">Resolución y gestión de problemas</span>
-<span class="font-caption text-caption text-text-muted">Análisis metódico de incidencias en planta y aplicación de soluciones bajo presión, transferible a la gestión de incidentes IT.</span>
-</div>
-</div>
-<div class="flex items-start gap-space-sm">
-<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">verified</span>
-<div>
-<span class="font-headline-sm text-body-sm text-text-primary block">Control de inventario y trazabilidad</span>
-<span class="font-caption text-caption text-text-muted">Registro, verificación y cuadre de stock con tolerancia mínima a error, equivalente a gestión de activos e inventario de sistemas.</span>
-</div>
-</div>
-<div class="flex items-start gap-space-sm">
-<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">verified</span>
-<div>
-<span class="font-headline-sm text-body-sm text-text-primary block">Resolución Dinámica en Equipo</span>
-<span class="font-caption text-caption text-text-muted">Comunicación asertiva entre departamentos técnicos y operativos para optimizar los flujos continuos.</span>
-</div>
-</div>
-</div>
-</div>
-<div class="mt-space-lg p-space-sm rounded-lg bg-surface-container-low font-code-inline text-caption text-text-muted">
-              // Competencia extrapolada: Resiliencia en despliegues y gestión de incidentes en tiempo real.
-            </div>
-</div>
-</div>
-</div>
-</div>
+
+<!-- TRAYECTORIA -->
+<section id="trayectoria">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">03 · trayectoria</span><h2>Formación &amp; <span class="grad">experiencia</span></h2></div>
+    </div>
+    <div class="tl-grid">
+      <div class="tl-col">
+        <h3 class="col-title reveal"><span class="ms">school</span>Formación</h3>
+        <div class="timeline">
+          <div class="card ti now reveal">
+            <div class="ti-top"><h4>CFGS Administración de Sistemas Informáticos en Red (ASIR)</h4><span class="when">2026 – 2028</span></div>
+            <div class="where">CITED · Modalidad Dual · Jerez de la Frontera</div>
+            <p>Sistemas operativos, redes, servidores Linux y Windows, bases de datos y seguridad.</p>
+          </div>
+          <div class="card ti ai reveal">
+            <div class="ti-top"><h4>Curso de Claude Code</h4><span class="when" style="color:var(--violet)">Dic 2026</span></div>
+            <div class="where">IA aplicada a desarrollo y automatización</div>
+          </div>
+          <div class="card ti reveal">
+            <div class="ti-top"><h4>CFGS Iluminación, captación y tratamiento de imagen</h4><span class="when old">Finalizado</span></div>
+            <div class="where">IES La Granja · Imagen y Sonido</div>
+          </div>
+          <div class="card ti reveal">
+            <div class="ti-top"><h4>CFGM Laboratorio de imagen</h4><span class="when old">Finalizado</span></div>
+            <div class="where">IES La Granja · Imagen y Sonido</div>
+          </div>
+        </div>
+      </div>
+      <div class="tl-col">
+        <h3 class="col-title reveal"><span class="ms">work</span>Experiencia</h3>
+        <div class="card job reveal d1">
+          <div class="job-head">
+            <div class="job-ic"><span class="ms">package_2</span></div>
+            <div><h4>Operador logístico · Amazon</h4><div class="where mono">3 años</div></div>
+          </div>
+          <ul>
+            <li><span class="ms">check_circle</span><span><b>Resolución de incidencias</b> en planta, rápido y con método.</span></li>
+            <li><span class="ms">check_circle</span><span><b>Control de inventario</b> y trazabilidad con margen de error mínimo.</span></li>
+            <li><span class="ms">check_circle</span><span><b>Trabajo por métricas</b> y procesos estandarizados, en equipo.</span></li>
+          </ul>
+          <div class="note"><span>$</span> lo que me llevo a IT: calma bajo presión, rigor y seguir procedimientos.</div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- SECCIÓN CONTACTO / FINAL WORKBENCH -->
-<section class="w-full py-space-3xl" id="contacto">
-<div class="max-w-6xl mx-auto px-gutter-mobile md:px-gutter">
-<div class="rounded-2xl bg-surface-dark text-on-surface p-space-xl md:p-space-2xl border border-border-hairline-dark relative overflow-hidden shadow-lg">
-<!-- Subtle network grid background decoration -->
-<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary/10 blur-3xl pointer-events-none"></div>
-<div class="max-w-2xl relative z-10">
-<span class="font-badge-label text-badge-label text-secondary-fixed tracking-widest uppercase">05 // CONECTAR</span>
-<h2 class="font-headline-lg text-headline-lg text-surface-card mt-space-xs mb-space-sm">
-            ¿Buscas incorporar un perfil técnico disciplinado en tu equipo de Sistemas o Redes?
-          </h2>
-<p class="font-body-lg text-body-md text-surface-dim mb-space-xl">
-            Disponible para entrevistas formativas, prácticas de FP Dual / FCT y colaboraciones en administración de sistemas, monitorización y soporte de infraestructura en Andalucía o remoto.
-          </p>
-<!-- Direct action items (No phone, no postal address for privacy) -->
-<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md">
-<a class="inline-flex items-center justify-center gap-space-sm px-space-lg py-space-md rounded-lg bg-secondary-container text-on-secondary-container font-headline-sm text-body-sm hover:brightness-105 transition-all shadow-md" href="https://mail.google.com/mail/?view=cm&fs=1&to=alvarogprod@gmail.com" rel="noreferrer" target="_blank" title="Escribir a alvarogprod@gmail.com vía Gmail">
-<span class="material-symbols-outlined text-[20px]">send</span>
-<span>Enviar Email de Contacto</span>
-</a>
-<button id="copy-email-contact" data-email="alvarogprod@gmail.com" title="Copiar alvarogprod@gmail.com" class="inline-flex items-center justify-center gap-space-sm px-space-md py-space-md rounded-lg bg-surface-dark-card text-on-primary-container font-headline-sm text-body-sm border border-border-hairline-dark hover:bg-border-hairline-dark/40 transition-all">
-<span class="material-symbols-outlined text-[20px]">content_copy</span>
-<span>Copiar email</span>
-</button>
-<a class="inline-flex items-center justify-center gap-space-sm px-space-lg py-space-md rounded-lg bg-surface-dark-card text-on-primary-container font-headline-sm text-body-sm border border-border-hairline-dark hover:bg-border-hairline-dark/40 transition-all" href="https://www.linkedin.com/in/alvaro-garcia-sanchez" rel="noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[20px]">link</span>
-<span>Conectar en LinkedIn</span>
-</a>
-</div>
-<div class="mt-space-lg flex items-center gap-space-md text-text-muted font-badge-label text-caption">
-<span class="flex items-center gap-1">
-<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
-              Respuesta en menos de 24h laborables
-            </span>
-<span>•</span>
-<span>Sanlúcar de Barrameda / Jerez / Remoto</span>
-</div>
-</div>
-</div>
-</div>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="wrap">
+    <div class="cta reveal">
+      <span class="eyebrow">04 · contacto</span>
+      <h2>¿Buscas un perfil junior con <span class="grad">ganas de aprender</span>?</h2>
+      <p>Busco empresa para la FP Dual / FCT en sistemas, redes o soporte IT. Hablemos.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=alvarogprod@gmail.com" target="_blank" rel="noreferrer"><span class="ms">send</span>alvarogprod@gmail.com</a>
+        <button class="btn" data-email="alvarogprod@gmail.com"><span class="ms">content_copy</span><span>Copiar email</span></button>
+        <a class="btn" href="https://www.linkedin.com/in/alvaro-garcia-sanchez" target="_blank" rel="noreferrer"><span class="ms">work</span>LinkedIn</a>
+        <a class="btn" href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer"><span class="ms">description</span>Ver CV</a>
+      </div>
+      <div class="cta-meta"><span><span class="ms">location_on</span>Sanlúcar de Barrameda · Jerez · Remoto</span><span><span class="ms">school</span>ASIR Dual · CITED</span></div>
+    </div>
+  </div>
 </section>
-<!-- MODAL / VISOR DE PDF INTEGRADO SIMULADOR GOOGLE DRIVE -->
-<div aria-modal="true" class="fixed inset-0 z-50 hidden bg-surface-dark/70 backdrop-blur-sm flex items-center justify-center p-space-sm md:p-space-lg" id="drive-pdf-modal" role="dialog">
-<div class="bg-surface-card w-full max-w-4xl h-[90vh] rounded-xl border border-border-hairline shadow-2xl flex flex-col overflow-hidden animate-fade-in">
-<!-- Modal Top Bar -->
-<div class="h-14 px-space-lg bg-surface-canvas border-b border-border-hairline flex items-center justify-between shrink-0">
-<div class="flex items-center gap-space-sm min-w-0">
-<div class="w-8 h-8 rounded bg-terminal-badge-bg text-secondary flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span class="mono">© 2026 Álvaro García Sánchez · ASIR</span>
+    <div class="links"><a href="https://www.linkedin.com/in/alvaro-garcia-sanchez" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/AlvaroG-Code" target="_blank" rel="noreferrer">GitHub</a><a href="#inicio">Volver arriba ↑</a></div>
+  </div>
+</footer>
+
+<!-- VISOR PDF DE GOOGLE DRIVE -->
+<div id="drive-pdf-modal" class="hidden" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-bar">
+      <div><h4 id="modal-project-title">Documento técnico</h4><small id="modal-project-category">Google Drive</small></div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <a class="btn btn-sm" id="modal-drive-link" href="#" target="_blank" rel="noreferrer"><span class="ms">open_in_new</span>Drive</a>
+        <button class="icon-btn" id="close-modal-btn" aria-label="Cerrar"><span class="ms">close</span></button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <p id="doc-sheet-desc"></p>
+      <iframe id="modal-pdf-iframe" title="Vista previa PDF" allow="autoplay"></iframe>
+    </div>
+  </div>
 </div>
-<div class="flex flex-col min-w-0">
-<h4 class="font-headline-sm text-body-sm text-text-primary truncate" id="modal-project-title">
-              Documento Técnico ASIR
-            </h4>
-<span class="font-badge-label text-[11px] text-text-muted truncate" id="modal-project-category">
-              Google Drive PDF Viewer Simulado
-            </span>
-</div>
-</div>
-<div class="flex items-center gap-space-xs shrink-0">
-<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-card border border-border-hairline font-badge-label text-caption text-secondary hover:text-primary transition-colors" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_iZCiWNH_De0JAftiMXvnWhXZZPlIouY0EHOEFeNWL3V1p4zVqgZuzjymAQ-R6ukzr3lhXpCo-hhm/pubhtml" id="modal-drive-link" rel="noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[14px]">cloud_download</span>
-<span class="hidden sm:inline">Drive</span>
-</a>
-<button class="p-1.5 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-container transition-all" id="close-modal-btn">
-<span class="material-symbols-outlined text-[20px]">close</span>
-</button>
-</div>
-</div>
-<!-- Modal Body (Visor real Google Drive) -->
-<div class="flex-1 overflow-y-auto bg-surface-container-low p-space-md md:p-space-xl flex flex-col items-center gap-space-md">
-<p id="doc-sheet-desc" class="w-full max-w-3xl font-body-sm text-body-sm text-text-muted leading-relaxed"></p>
-<div class="w-full max-w-3xl rounded-lg overflow-hidden border border-border-hairline bg-surface-dark" style="min-height:60vh">
-<iframe id="modal-pdf-iframe" title="Vista previa PDF en Google Drive" class="w-full" style="height:60vh;border:0" allow="autoplay"></iframe>
-</div>
-<p class="w-full max-w-3xl font-caption text-caption text-text-muted text-center">Si la vista previa no carga, ábrelo directamente en Drive con el botón superior.</p>
-</div>
-<!-- Modal Footer -->
-<div class="h-12 px-space-lg bg-surface-card border-t border-border-hairline flex items-center justify-between text-caption font-badge-label text-text-muted shrink-0">
-<span>Presiona <kbd class="px-1.5 py-0.5 rounded bg-surface-container text-text-primary text-[10px]">ESC</kbd> para cerrar</span>
-<button class="text-secondary hover:text-primary transition-colors font-headline-sm text-caption" id="close-modal-footer-btn">
-          Cerrar Vista Previa
-        </button>
-</div>
-</div>
-</div>
-<!-- CLIENT-SIDE SCRIPT: DRIVE CSV DINÁMICO, FILTROS, BÚSQUEDA Y MODAL -->
+
 <script>
-const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT_iZCiWNH_De0JAftiMXvnWhXZZPlIouY0EHOEFeNWL3V1p4zVqgZuzjymAQ-R6ukzr3lhXpCo-hhm/pub?output=csv";
-const CATEGORY_LABELS = { linux: "LINUX & SERVIDORES", redes: "REDES & PACKET TRACER", windows: "WINDOWS SERVER & AD", scripts: "SCRIPTS & AUTOMATIZACIÓN", bd: "BASES DE DATOS" };
-let ALL_PROJECTS = [];
-// Copia local SIN backend ni Google: edita aquí o en proyectos.json.
-// Funciona hasta con doble clic (file://), donde los fetch pueden fallar.
-const LOCAL_PROJECTS = [
-  // Ejemplo (bórralo cuando el Sheet tenga datos reales):
-  // { titulo: "Servidor Linux corporativo (DNS + DHCP)", categoria: "linux", descripcion: "Debian + BIND9 + DHCP con reservas por MAC.", tags: "Debian,BIND9,DHCP", drive_id: "PEGAR_ID_DE_DRIVE", fecha: "ASIR 2026", destacado: true },
+/* ---------- Efectos: navbar, aparición, texto escrito, terminal ---------- */
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const header = document.getElementById("top");
+addEventListener("scroll", () => header.classList.toggle("scrolled", scrollY > 20), { passive: true });
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+function observeReveals() { document.querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el)); }
+observeReveals();
+
+// Enlace activo del menú
+const navLinks = [...document.querySelectorAll(".nav-links a")];
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+}), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("main section[id]").forEach(s => spy.observe(s));
+
+// Rol que se escribe solo
+const roles = ["Estudiante de ASIR", "Sistemas & Redes", "Cloud & Automatización", "IA aplicada a IT"];
+const typedEl = document.getElementById("typed");
+(function typeLoop(i = 0, j = 0, del = false) {
+  if (reduce) { typedEl.textContent = roles[0]; return; }
+  const w = roles[i];
+  typedEl.textContent = w.slice(0, j);
+  if (!del && j === w.length) return setTimeout(() => typeLoop(i, j, true), 1800);
+  if (del && j === 0) return setTimeout(() => typeLoop((i + 1) % roles.length, 0, false), 300);
+  setTimeout(() => typeLoop(i, j + (del ? -1 : 1), del), del ? 35 : 70);
+})();
+
+// Terminal animada
+const termLines = [
+  ["c", "whoami"],
+  ["o", "álvaro · estudiante de <b>ASIR</b> (1º, dual)"],
+  ["c", "cat objetivos.txt"],
+  ["o", "sistemas · redes · cloud · <b>automatización</b>"],
+  ["c", "cv --qr"]
 ];
-function normalizeLocal(p) {
+const term = document.getElementById("term");
+const qrHtml = '<div class="term-qr" id="term-qr"><a href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer"><img src="qr-code-github.png" alt="QR del CV"/></a><div><a href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer">» ver CV</a><a href="CV_Alvaro_Garcia_Sanchez_2026.pdf" download="CV_Alvaro_Garcia_Sanchez_2026.pdf">» descargar CV</a><small>escanéalo con el móvil</small></div></div>';
+async function runTerm() {
+  const wait = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
+  await wait(700);
+  for (const [t, txt] of termLines) {
+    const div = document.createElement("div");
+    if (t === "c") {
+      div.innerHTML = '<span class="p">❯</span> <span class="c"></span>';
+      term.appendChild(div);
+      const span = div.querySelector(".c");
+      for (const ch of txt) { span.textContent += ch; await wait(45); }
+      await wait(250);
+    } else {
+      div.className = "o"; div.innerHTML = txt; term.appendChild(div); await wait(380);
+    }
+  }
+  term.insertAdjacentHTML("beforeend", qrHtml);
+  requestAnimationFrame(() => document.getElementById("term-qr").classList.add("show"));
+}
+runTerm();
+
+/* ---------- Proyectos desde Google Sheets (CSV) / proyectos.json / local ---------- */
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT_iZCiWNH_De0JAftiMXvnWhXZZPlIouY0EHOEFeNWL3V1p4zVqgZuzjymAQ-R6ukzr3lhXpCo-hhm/pub?output=csv";
+const CATEGORY_LABELS = { linux: "LINUX", redes: "REDES", windows: "WINDOWS", scripts: "SCRIPTS", bd: "BASES DE DATOS" };
+let ALL_PROJECTS = [];
+// Copia local sin Google: añade aquí proyectos (mismo formato) o en proyectos.json.
+const LOCAL_PROJECTS = [
+  // { titulo: "Servidor Linux (DNS + DHCP)", categoria: "linux", descripcion: "…", tags: "Ubuntu,DHCP", drive_id: "ID_DE_DRIVE", fecha: "ASIR 2026", destacado: true },
+];
+function extractDriveId(input) { if (!input) return ""; input = String(input).trim(); const m = input.match(/[\-\w]{25,}/); return m ? m[0] : input; }
+const driveViewUrl = id => "https://drive.google.com/file/d/" + id + "/view";
+const drivePreviewUrl = id => "https://drive.google.com/file/d/" + id + "/preview";
+function escapeHtml(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+const isTrue = v => v === true || /^(1|si|sí|true|destacado)$/i.test(String(v || ""));
+function normalize(p) {
   return {
     titulo: p.titulo || p.title || "Sin título",
     categoria: String(p.categoria || p.category || "linux").toLowerCase().trim(),
@@ -551,259 +536,110 @@ function normalizeLocal(p) {
     tags: p.tags || "",
     drive_id: extractDriveId(p.drive_id || p.preview_url || p.drive_url || p.url || ""),
     fecha: p.fecha || p.date || "ASIR",
-    destacado: p.destacado === true || /^(1|si|sí|true|destacado)$/i.test(String(p.destacado || ""))
+    destacado: isTrue(p.destacado)
   };
+}
+function parseCSV(text) {
+  let cur = [""], inQ = false; const out = [cur];
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (inQ) { if (c === '"') { if (text[i+1] === '"') { cur[cur.length-1] += '"'; i++; } else inQ = false; } else cur[cur.length-1] += c; }
+    else if (c === '"') inQ = true;
+    else if (c === ",") cur.push("");
+    else if (c === "\n") out.push(cur = [""]);
+    else if (c !== "\r") cur[cur.length-1] += c;
+  }
+  return out.filter(r => r.some(x => String(x).trim() !== "")).map(r => r.map(x => String(x).trim()));
+}
+function cardHtml(p, idx) {
+  const label = CATEGORY_LABELS[p.categoria] || p.categoria.toUpperCase();
+  const tags = p.tags.split(/[;,|]/).map(t => t.trim()).filter(Boolean).slice(0, 6).map(t => '<span class="chip">' + escapeHtml(t) + '</span>').join("");
+  const view = p.drive_id ? driveViewUrl(p.drive_id) : "#proyectos";
+  return '<article class="card project-card reveal" data-category="' + escapeHtml(p.categoria) + '" data-tags="' + escapeHtml((p.titulo + " " + p.tags + " " + p.descripcion).toLowerCase()) + '">' +
+    '<div class="pc-top"><span class="badge">' + (p.destacado ? "★ " : "") + escapeHtml(label) + '</span><span class="pc-date">' + escapeHtml(p.fecha) + '</span></div>' +
+    '<h3>' + escapeHtml(p.titulo) + '</h3><p>' + escapeHtml(p.descripcion) + '</p><div class="chips">' + tags + '</div>' +
+    '<div class="pc-foot"><button class="open-modal-btn" data-idx="' + idx + '"><span class="ms">visibility</span>Ver documentación</button>' +
+    '<a href="' + view + '" target="_blank" rel="noreferrer" title="Abrir en Google Drive"><span class="ms">open_in_new</span></a></div></article>';
 }
 function renderProjects() {
   const grid = document.getElementById("projects-grid");
-  const loading = document.getElementById("projects-loading");
-  const empty = document.getElementById("projects-empty");
-  if (loading) loading.remove();
+  document.getElementById("projects-loading")?.remove();
   grid.querySelectorAll(".project-card").forEach(n => n.remove());
-  if (ALL_PROJECTS.length === 0) {
-    if (empty) empty.classList.remove("hidden");
-  } else {
-    if (empty) empty.classList.add("hidden");
-    grid.insertAdjacentHTML("afterbegin", ALL_PROJECTS.map(cardHtml).join(""));
-  }
-  updateCounts();
-  applyFilters();
-}
-
-function extractDriveId(input) {
-  if (!input) return "";
-  input = String(input).trim();
-  const m = input.match(/[\-\w]{25,}/);
-  return m ? m[0] : input;
-}
-function driveViewUrl(id) { return "https://drive.google.com/file/d/" + id + "/view"; }
-function drivePreviewUrl(id) { return "https://drive.google.com/file/d/" + id + "/preview"; }
-function escapeHtml(str) {
-  return String(str == null ? "" : str).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-// Parser CSV mínimo con soporte de comillas
-function parseCSV(text) {
-  const rows = [];
-  let cur = [""], inQ = false, r = 0;
-  const out = [cur];
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (inQ) {
-      if (c === '"') {
-        if (text[i+1] === '"') { cur[cur.length-1] += '"'; i++; }
-        else inQ = false;
-      } else cur[cur.length-1] += c;
-    } else {
-      if (c === '"') inQ = true;
-      else if (c === ",") cur.push("");
-      else if (c === "\n") { out.push(cur = [""]); }
-      else if (c === "\r") { /* skip */ }
-      else cur[cur.length-1] += c;
-    }
-  }
-  return out.filter(row => row.some(cell => String(cell).trim() !== "")).map(row => row.map(c => String(c).trim()));
-}
-function rowToProject(headers, row) {
-  const get = (name) => {
-    const idx = headers.indexOf(name);
-    return idx >= 0 ? (row[idx] || "") : "";
-  };
-  const driveRaw = get("drive_id") || get("preview_url") || get("drive_url") || get("url") || "";
-  return {
-    titulo: get("titulo") || get("title") || "Sin título",
-    categoria: (get("categoria") || get("category") || "linux").toLowerCase().trim(),
-    descripcion: get("descripcion") || get("description") || "",
-    tags: get("tags") || "",
-    drive_id: extractDriveId(driveRaw),
-    fecha: get("fecha") || get("date") || "ASIR",
-    destacado: /^(1|si|sí|true|destacado)$/i.test(get("destacado") || "")
-  };
-}
-function badgeFor(p) {
-  const label = CATEGORY_LABELS[p.categoria] || p.categoria.toUpperCase();
-  if (p.destacado) return '<span class="inline-flex items-center gap-1 font-badge-label text-[11px] px-2 py-0.5 rounded bg-terminal-badge-bg text-secondary border border-terminal-badge-border"><span class="material-symbols-outlined text-[12px]">star</span>DESTACADO · ' + escapeHtml(label) + '</span>';
-  return '<span class="inline-flex items-center gap-1 font-badge-label text-[11px] px-2 py-0.5 rounded bg-surface-container text-text-muted">' + escapeHtml(label) + '</span>';
-}
-function tagsHtml(p) {
-  return p.tags.split(/[;,|]/).map(t => t.trim()).filter(Boolean).slice(0, 6)
-    .map(t => '<span class="px-2 py-0.5 rounded bg-surface-container font-badge-label text-caption text-text-primary">' + escapeHtml(t) + '</span>').join("");
-}
-function cardHtml(p, idx) {
-  const view = p.drive_id ? driveViewUrl(p.drive_id) : "#proyectos";
-  return '<article class="project-card bg-surface-card rounded-xl border border-border-hairline p-space-lg flex flex-col justify-between shadow-sm hover:border-terminal-badge-border hover:shadow-md transition-all" data-category="' + escapeHtml(p.categoria) + '" data-tags="' + escapeHtml((p.titulo + " " + p.tags + " " + p.descripcion).toLowerCase()) + '">' +
-    '<div><div class="flex items-center justify-between mb-space-sm">' + badgeFor(p) + '<span class="font-caption text-caption text-text-muted">' + escapeHtml(p.fecha) + '</span></div>' +
-    '<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs leading-snug">' + escapeHtml(p.titulo) + '</h3>' +
-    '<p class="font-body-sm text-body-sm text-text-muted mb-space-md">' + escapeHtml(p.descripcion) + '</p>' +
-    '<div class="flex flex-wrap gap-1.5 mb-space-lg">' + tagsHtml(p) + '</div></div>' +
-    '<div class="flex items-center justify-between gap-space-sm pt-space-sm border-t border-surface-container">' +
-    '<button class="open-modal-btn inline-flex items-center gap-space-xs text-secondary font-headline-sm text-caption hover:text-primary transition-colors" data-idx="' + idx + '"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver Documentación</span></button>' +
-    '<a class="text-text-muted hover:text-primary transition-colors p-1" href="' + view + '" rel="noreferrer" target="_blank" title="Abrir archivo en Google Drive"><span class="material-symbols-outlined text-[18px]">open_in_new</span></a>' +
-    '</div></article>';
-}
-function updateCounts() {
+  document.getElementById("projects-empty").classList.toggle("hidden", ALL_PROJECTS.length > 0);
+  if (ALL_PROJECTS.length) grid.insertAdjacentHTML("afterbegin", ALL_PROJECTS.map(cardHtml).join(""));
   const n = ALL_PROJECTS.length;
-  const label = document.getElementById("projects-count-label");
-  const num = document.getElementById("projects-count-num");
-  if (label) label.textContent = n === 0 ? "Sin proyectos todavía — añade filas a tu Google Sheet" : (n + (n === 1 ? " memoria técnica en PDF" : " memorias técnicas en PDF"));
-  if (num) num.textContent = n;
+  document.getElementById("projects-count-label").textContent = n === 0 ? "Publicando las primeras prácticas" : n + (n === 1 ? " memoria técnica" : " memorias técnicas") + " en PDF";
+  document.getElementById("projects-count-num").textContent = n;
+  applyFilters(); observeReveals();
 }
 function applyFilters() {
-  const active = (document.querySelector(".filter-btn.bg-primary") || {}).dataset?.category || "all";
-  const q = (document.getElementById("project-search")?.value || "").toLowerCase().trim();
-  document.querySelectorAll("#projects-grid .project-card").forEach(card => {
-    const okCat = active === "all" || card.dataset.category === active;
-    const okQ = !q || (card.dataset.tags || "").includes(q);
-    card.classList.toggle("hidden", !(okCat && okQ));
-  });
+  const active = document.querySelector(".filter-btn.active")?.dataset.category || "all";
+  const q = (document.getElementById("project-search").value || "").toLowerCase().trim();
+  document.querySelectorAll(".project-card").forEach(c => c.classList.toggle("hidden", !((active === "all" || c.dataset.category === active) && (!q || c.dataset.tags.includes(q)))));
+}
+async function loadProjects() {
+  const isFile = location.protocol === "file:";
+  let loadError = null;
+  if (!isFile) {
+    try {
+      const res = await fetch(CSV_URL + "&t=" + Date.now(), { mode: "cors", cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const rows = parseCSV(await res.text());
+      if (rows.length >= 2) {
+        const h = rows[0].map(x => x.toLowerCase());
+        ALL_PROJECTS = rows.slice(1).map(r => normalize(Object.fromEntries(h.map((k, i) => [k, r[i] || ""])))).filter(p => p.titulo !== "Sin título" || p.drive_id);
+      }
+    } catch (e) { console.error("Error cargando CSV:", e); loadError = e.message || String(e); }
+    if (!ALL_PROJECTS.length) {
+      try { const r2 = await fetch("proyectos.json", { cache: "no-store" }); if (r2.ok) { const arr = await r2.json(); if (Array.isArray(arr)) ALL_PROJECTS = arr.map(normalize); } } catch (e) {}
+    }
+  }
+  if (!ALL_PROJECTS.length && LOCAL_PROJECTS.length) ALL_PROJECTS = LOCAL_PROJECTS.map(normalize);
+  renderProjects();
+  const err = document.getElementById("projects-error");
+  if (!ALL_PROJECTS.length && loadError) {
+    document.getElementById("projects-empty").classList.add("hidden");
+    err.classList.remove("hidden");
+    err.innerHTML = '<span class="ms">cloud_off</span><b>No se pudo conectar con Google Drive</b>Puede ser la red o un bloqueador.<br/><button class="btn btn-sm" onclick="location.reload()">Reintentar</button>';
+  }
 }
 function openModalByIndex(idx) {
-  const p = ALL_PROJECTS[idx];
-  if (!p) return;
-  const modal = document.getElementById("drive-pdf-modal");
-  const t = document.getElementById("modal-project-title");
-  const c = document.getElementById("modal-project-category");
-  const d = document.getElementById("doc-sheet-desc");
-  const f = document.getElementById("modal-pdf-iframe");
-  const l = document.getElementById("modal-drive-link");
-  if (t) t.textContent = p.titulo;
-  if (c) c.textContent = (CATEGORY_LABELS[p.categoria] || p.categoria) + " · Google Drive";
-  if (d) d.textContent = p.descripcion;
-  if (f) f.src = p.drive_id ? drivePreviewUrl(p.drive_id) : "about:blank";
-  if (l && p.drive_id) l.href = driveViewUrl(p.drive_id);
-  modal.classList.remove("hidden");
+  const p = ALL_PROJECTS[idx]; if (!p) return;
+  document.getElementById("modal-project-title").textContent = p.titulo;
+  document.getElementById("modal-project-category").textContent = (CATEGORY_LABELS[p.categoria] || p.categoria) + " · Google Drive";
+  document.getElementById("doc-sheet-desc").textContent = p.descripcion;
+  document.getElementById("modal-pdf-iframe").src = p.drive_id ? drivePreviewUrl(p.drive_id) : "about:blank";
+  if (p.drive_id) document.getElementById("modal-drive-link").href = driveViewUrl(p.drive_id);
+  document.getElementById("drive-pdf-modal").classList.remove("hidden");
   document.body.style.overflow = "hidden";
 }
 function closeModal() {
-  const modal = document.getElementById("drive-pdf-modal");
-  const f = document.getElementById("modal-pdf-iframe");
-  if (f) f.src = "about:blank";
-  modal.classList.add("hidden");
+  document.getElementById("modal-pdf-iframe").src = "about:blank";
+  document.getElementById("drive-pdf-modal").classList.add("hidden");
   document.body.style.overflow = "";
 }
-async function loadProjects() {
-  const loading = document.getElementById("projects-loading");
-  const empty = document.getElementById("projects-empty");
-  const errBox = document.getElementById("projects-error");
-  let loadError = null;
-  let source = "drive";
-  const isFileProto = window.location && window.location.protocol === "file:";
-  // 1. Intentar Google Sheets CSV (sin backend, solo frontend). En file:// (doble clic)
-  // el navegador bloquea fetch por CORS/seguridad: se salta directo a datos locales.
-  if (isFileProto) {
-    loadError = null;
-  } else try {
-    const res = await fetch(CSV_URL + (CSV_URL.includes("?") ? "&" : "?") + "t=" + Date.now(), { mode: "cors", cache: "no-store" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const text = await res.text();
-    const rows = parseCSV(text);
-    if (rows.length >= 2) {
-      const headers = rows[0].map(h => String(h).toLowerCase().trim());
-      const parsed = rows.slice(1).map(r => rowToProject(headers, r)).filter(p => (p.titulo && p.titulo !== "Sin título") || p.drive_id);
-      if (parsed.length > 0) { ALL_PROJECTS = parsed; source = "drive"; }
-      else loadError = "CSV vacío (solo cabecera o sin filas)";
-    } else loadError = "CSV vacío (el Sheet no tiene filas publicadas)";
-  } catch (e) {
-    console.error("Error cargando CSV:", e);
-    loadError = e.message || String(e);
-  }
-  // 2. Fallback sin backend: proyectos.json local (vale en hosting estático; en file:// el navegador lo bloquea, por eso existe el inline)
-  if (!isFileProto && ALL_PROJECTS.length === 0) {
-    try {
-      const r2 = await fetch("proyectos.json", { cache: "no-store" });
-      if (r2.ok) {
-        const arr = await r2.json();
-        if (Array.isArray(arr) && arr.length > 0) { ALL_PROJECTS = arr.map(normalizeLocal); source = "local-json"; }
-      }
-    } catch (e2) { /* file:// bloquea fetch local: se usa el inline */ }
-  }
-  // 3. Fallback final inline (funciona hasta con doble clic)
-  if (ALL_PROJECTS.length === 0 && LOCAL_PROJECTS.length > 0) {
-    ALL_PROJECTS = LOCAL_PROJECTS.map(normalizeLocal);
-    source = "local-inline";
-  }
-  renderProjects();
-  if (isFileProto) {
-    // Modo doble clic: sin fetch, sin error rojo. Solo datos incrustados.
-    if (errBox) errBox.classList.add("hidden");
-    const lbl = document.getElementById("projects-count-label");
-    if (lbl) {
-      if (ALL_PROJECTS.length > 0) lbl.textContent += " · modo archivo local (doble clic)";
-      else lbl.textContent = "Modo archivo local (doble clic): edita LOCAL_PROJECTS en index.html o sirve la web para usar Drive";
-    }
-    return;
-  }
-  if (errBox) {
-    if (ALL_PROJECTS.length > 0 && source !== "drive") {
-      errBox.classList.remove("hidden");
-      errBox.innerHTML = '<p class="font-headline-sm text-body-sm font-semibold mb-1">Drive no disponible (' + escapeHtml(loadError || "sin datos") + '): mostrando copia local.</p>' +
-        '<div class="flex items-center justify-center gap-space-sm flex-wrap">' +
-        '<button id="projects-retry" class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-headline-sm text-caption">Reintentar Drive</button>' +
-        '</div>';
-      errBox.querySelector("#projects-retry")?.addEventListener("click", () => {
-        errBox.classList.add("hidden");
-        ALL_PROJECTS = [];
-        if (loading) { /* ya eliminado en primer render; recargar es más fiable */ location.reload(); return; }
-        loadProjects();
-      });
-    } else if (ALL_PROJECTS.length === 0 && loadError && loadError !== "CSV vacío (el Sheet no tiene filas publicadas)" && loadError !== "CSV vacío (solo cabecera o sin filas)") {
-      errBox.classList.remove("hidden");
-      errBox.innerHTML = '<p class="font-headline-sm text-body-sm font-semibold mb-1">No se pudo cargar el Sheet (' + escapeHtml(loadError) + ')</p>' +
-        '<p class="mb-3">Esto suele ser red/bloqueador o abrir con doble clic. Prueba con servidor local (<code>npx serve .</code>) o mete los proyectos en <code>proyectos.json</code> / <code>LOCAL_PROJECTS</code>, que no necesitan a Google. CSV usado:<br/><code class="break-all">' + escapeHtml(CSV_URL) + '</code></p>' +
-        '<div class="flex items-center justify-center gap-space-sm flex-wrap">' +
-        '<button id="projects-retry" class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-headline-sm text-caption">Reintentar</button>' +
-        '<a class="font-headline-sm text-caption text-secondary hover:text-primary" target="_blank" rel="noreferrer" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_iZCiWNH_De0JAftiMXvnWhXZZPlIouY0EHOEFeNWL3V1p4zVqgZuzjymAQ-R6ukzr3lhXpCo-hhm/pubhtml">Abrir Sheet publicado</a>' +
-        '</div>';
-      errBox.querySelector("#projects-retry")?.addEventListener("click", () => {
-        errBox.classList.add("hidden");
-        ALL_PROJECTS = [];
-        location.reload();
-      });
-    } else {
-      errBox.classList.add("hidden");
-    }
-  }
-}
-document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".filter-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach(b => { b.classList.remove("bg-primary", "text-on-primary"); b.classList.add("bg-surface-card", "text-text-muted"); });
-      btn.classList.remove("bg-surface-card", "text-text-muted");
-      btn.classList.add("bg-primary", "text-on-primary");
-      applyFilters();
-    });
-  });
-  document.getElementById("project-search")?.addEventListener("input", applyFilters);
-  // Copiar email al portapapeles (funciona aunque no haya cliente de correo)
-  document.querySelectorAll("[data-email]").forEach(btn => {
-    btn.addEventListener("click", async () => {
-      const email = btn.dataset.email || "alvarogprod@gmail.com";
-      try {
-        await navigator.clipboard.writeText(email);
-      } catch (e) {
-        const ta = document.createElement("textarea");
-        ta.value = email;
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand("copy"); } catch (err) {}
-        ta.remove();
-      }
-      const original = btn.innerHTML;
-      btn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span><span>Copiado</span>';
-      setTimeout(() => { btn.innerHTML = original; }, 1600);
-    });
-  });
-  const tg = document.getElementById("toggle-config-btn");
-  const dr = document.getElementById("drive-config-drawer");
-  tg?.addEventListener("click", () => dr?.classList.toggle("hidden"));
-  document.getElementById("projects-grid")?.addEventListener("click", (e) => {
-    const b = e.target.closest(".open-modal-btn");
-    if (b && b.dataset.idx !== undefined) openModalByIndex(Number(b.dataset.idx));
-  });
-  document.getElementById("close-modal-btn")?.addEventListener("click", closeModal);
-  document.getElementById("close-modal-footer-btn")?.addEventListener("click", closeModal);
-  document.getElementById("drive-pdf-modal")?.addEventListener("click", (e) => { if (e.target.id === "drive-pdf-modal") closeModal(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !document.getElementById("drive-pdf-modal").classList.contains("hidden")) closeModal(); });
-  loadProjects();
-});
+
+document.querySelectorAll(".filter-btn").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); applyFilters();
+}));
+document.getElementById("project-search").addEventListener("input", applyFilters);
+document.getElementById("projects-grid").addEventListener("click", e => { const b = e.target.closest(".open-modal-btn"); if (b) openModalByIndex(+b.dataset.idx); });
+document.getElementById("close-modal-btn").addEventListener("click", closeModal);
+document.getElementById("drive-pdf-modal").addEventListener("click", e => { if (e.target.id === "drive-pdf-modal") closeModal(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+// Copiar email
+document.querySelectorAll("[data-email]").forEach(btn => btn.addEventListener("click", async () => {
+  const email = btn.dataset.email;
+  try { await navigator.clipboard.writeText(email); }
+  catch (e) { const ta = document.createElement("textarea"); ta.value = email; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (_) {} ta.remove(); }
+  const original = btn.innerHTML;
+  btn.innerHTML = '<span class="ms">check</span><span>Copiado</span>';
+  setTimeout(() => { btn.innerHTML = original; }, 1600);
+}));
+
+loadProjects();
 </script>
-</div></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_8px_rgba(0,0,0,0.02)]"><div class="max-w-6xl mx-auto px-gutter-mobile md:px-gutter py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col items-center md:items-start gap-space-xs"><div class="flex items-center gap-space-xs font-badge-label text-code-inline text-text-primary"><span class="material-symbols-outlined text-primary text-[18px]">terminal</span><span>Álvaro García Sánchez · Portfolio ASIR</span></div><p class="font-caption text-caption text-text-muted text-center md:text-left">Portfolio y banco de prácticas técnicas ASIR con sincronización a Google Drive</p></div><div class="flex items-center gap-space-md text-on-surface-variant"><a class="inline-flex items-center gap-space-xs font-caption text-caption hover:text-primary transition-colors" href="https://www.linkedin.com/in/alvaro-garcia-sanchez" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">link</span><span>LinkedIn</span></a><a class="inline-flex items-center gap-space-xs font-caption text-caption hover:text-primary transition-colors" href="#proyectos"><span class="material-symbols-outlined text-[16px]">folder_shared</span><span>Documentación Drive</span></a></div><div class="font-caption text-caption text-text-muted text-center md:text-right">© 2026 Álvaro García Sánchez • ASIR</div></div></footer></body></html>
+</body>
+</html>
