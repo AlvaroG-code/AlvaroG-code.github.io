@@ -88,6 +88,13 @@ button.u:hover{background:#25486b}.u[aria-pressed=true]{background:#2a5c92;borde
 .alb{display:grid;grid-template-columns:26px 1fr auto;gap:0 13px;width:100%;text-align:left;background:none;border:0;padding:9px 16px;align-items:center}
 .alb svg{width:24px;grid-row:1/3}.alb b{font-weight:600;font-size:17.5px;line-height:1.25}.alb small{grid-column:2/4;font-size:15.5px;line-height:1.3;color:#42566a;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}.alb time{grid-column:3;grid-row:1;font-size:15px;color:#42566a}
 .alb:hover,.alb:focus-visible{background:#d3e3f6}.alb:focus-visible{outline-offset:-4px}
+.vent[hidden]{display:none}.dentro:has(.vent[hidden]){grid-template-columns:minmax(0,1fr)}.dentro:has(.vent[hidden]) .rack{grid-template-columns:repeat(3,minmax(0,1fr))}.dentro:has(.vent[hidden]) .u{align-content:start;padding-block:13px 15px}
+/* proyectos: un monitor que enseña y ejecuta cada uno */
+.banco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:22px;align-items:stretch}.banco .u{align-content:center}.banco .u b{font-size:21px}.banco .u .con{color:#8fe3bb;margin-top:5px}.banco .u[aria-pressed=true] .con{color:#c4f5dc}
+.monitor{background:#081624;border:4px solid #35536f;border-radius:10px;padding:12px 12px 0}
+.pantalla{position:relative;aspect-ratio:1008/640;overflow:hidden;border-radius:4px;background:#fff}.pantalla img{display:block;width:100%;height:100%;object-fit:cover}
+.pantalla iframe{position:absolute;left:0;top:0;width:1008px;height:640px;border:0;background:#fff;transform:scale(var(--z,1));transform-origin:0 0}
+.pie{display:flex;justify-content:center;gap:12px;padding:12px 0}.pie>*{border:3px solid var(--led);border-radius:8px;background:none;color:#eaf1f7;font-weight:800;font-size:18px;line-height:1.3;padding:8px 20px;text-decoration:none}.pie button{background:var(--led);color:#06201a}.pie>:hover{background:#fff;border-color:#fff;color:#10243a}
 /* contacto: un ticket de soporte */
 #contacto{padding-bottom:84px}
 .ticket{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:34px;align-items:start}
@@ -115,7 +122,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline}footer 
 #visor{--foco:#1f55b5}
 /* en pantallas muy bajas no cabe fijo: se usa pulsando las paradas */
 @media(max-height:540px){#seguimiento{height:auto;padding-top:40px}.viaje{position:static;height:auto}.baja{visibility:hidden}}
-@media(max-width:1000px){.viaje{--w:240px}}
+@media(max-width:1000px){.viaje{--w:240px}.banco{grid-template-columns:minmax(0,1fr)}.banco .rack{grid-template-columns:repeat(3,minmax(0,1fr))}.banco .u{align-content:start}}
 @media(max-height:720px) and (min-width:821px){main section{padding-top:40px}.viaje{--w:250px}.viaje h2{font-size:60px;margin-bottom:16px}}
 @media(max-width:820px){
  :root{--g:3px}.w{width:calc(100% - 20px)}.ranura{margin-inline:-5px}
@@ -129,6 +136,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline}footer 
  .marco{position:relative;grid-row:2}.cintaT{grid-row:3;height:18px}.paradas{grid-row:4}.ficha,.ficha:nth-of-type(n+5){position:static;width:auto;grid-area:5/1;justify-content:start;padding:8px 6px 0}.baja{grid-row:6;margin-top:14px}
  .ficha h3{font-size:25px}.ficha.it h3{font-size:21px}.paradas button{font-size:0;padding:0 0 6px}.paradas button::before{width:19px;height:19px}
  .dentro{grid-template-columns:minmax(0,1fr);gap:14px}.vent{scroll-margin-top:12px}#lista{flex-basis:auto}.alb{padding:10px 14px}
+ .dentro:has(.vent[hidden]) .rack{grid-template-columns:minmax(0,1fr)}.banco .rack{grid-template-columns:minmax(0,1fr)}.banco{gap:14px}.monitor{padding:8px 8px 0}#probar,.solopc{display:none}
  .ticket{grid-template-columns:minmax(0,1fr);gap:26px}.ticket form{grid-template-columns:minmax(0,1fr)}.crear{justify-self:stretch}.papel{padding:26px 22px 30px;transform:none}.papel h3{font-size:50px}
  #caja{width:100vw;max-width:none;height:100dvh;max-height:none;border-radius:0;padding:16px 16px 26px}#contacto{padding-bottom:60px}
  footer .w{padding-inline:6px}footer b{flex-basis:100%}#flota{right:14px;bottom:14px;padding:9px 18px}
@@ -142,7 +150,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline}footer 
  <div class="f r2"><h1 class="x">Álvaro García Sánchez</h1></div>
  <div class="f r3"><div class="cod x">ASIR</div><div class="serv"><h2>Servicio: FP Dual o FCT</h2><p>Estudiante de primero con experiencia en gestión de incidencias en Amazon. Listo para entregar en tu empresa.</p></div><div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 53 53" class="segno"><path class="qrline" stroke="#000" d="M0 0.5h7m1 0h3m1 0h2m3 0h2m5 0h1m2 0h4m1 0h2m6 0h1m1 0h1m3 0h7m-53 1h1m5 0h1m1 0h2m2 0h2m2 0h1m2 0h2m4 0h3m1 0h2m1 0h3m1 0h1m1 0h6m2 0h1m5 0h1m-53 1h1m1 0h3m1 0h1m2 0h2m3 0h1m1 0h2m1 0h1m1 0h2m2 0h1m1 0h1m2 0h2m2 0h2m7 0h1m2 0h1m1 0h3m1 0h1m-53 1h1m1 0h3m1 0h1m1 0h1m3 0h5m1 0h4m1 0h1m1 0h1m2 0h1m2 0h1m2 0h4m3 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-53 1h1m1 0h3m1 0h1m4 0h3m1 0h2m5 0h1m1 0h5m5 0h7m1 0h1m3 0h1m1 0h3m1 0h1m-53 1h1m5 0h1m4 0h1m1 0h4m1 0h3m1 0h1m1 0h1m3 0h1m2 0h2m1 0h1m1 0h1m3 0h3m3 0h1m5 0h1m-53 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-45 1h1m3 0h1m6 0h1m1 0h1m2 0h1m3 0h2m2 0h2m1 0h1m1 0h1m1 0h3m-42 1h1m1 0h2m1 0h3m3 0h1m2 0h1m3 0h3m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h1m2 0h1m1 0h2m-53 1h2m2 0h1m2 0h9m5 0h2m1 0h1m2 0h1m1 0h2m2 0h1m6 0h4m1 0h1m5 0h1m-52 1h1m2 0h1m2 0h3m1 0h2m5 0h1m1 0h3m2 0h1m2 0h1m2 0h6m2 0h1m4 0h4m1 0h4m-52 1h1m1 0h2m4 0h1m2 0h6m3 0h1m2 0h1m3 0h2m3 0h2m1 0h2m7 0h3m1 0h1m-49 1h3m1 0h1m1 0h1m1 0h1m6 0h1m1 0h1m6 0h1m1 0h3m1 0h2m1 0h1m2 0h1m4 0h2m4 0h2m1 0h2m-51 1h2m2 0h1m5 0h1m3 0h6m1 0h1m1 0h1m1 0h4m2 0h1m2 0h1m2 0h1m1 0h1m2 0h3m1 0h2m1 0h1m1 0h1m-49 1h5m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m1 0h5m4 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m2 0h2m-52 1h2m1 0h2m1 0h1m4 0h1m1 0h2m1 0h1m2 0h6m3 0h1m6 0h4m1 0h3m5 0h1m2 0h1m-53 1h2m2 0h4m1 0h2m3 0h1m1 0h2m3 0h1m7 0h2m1 0h1m1 0h1m1 0h2m1 0h1m4 0h2m-44 1h1m4 0h2m2 0h2m1 0h1m3 0h1m1 0h1m2 0h2m1 0h2m5 0h2m1 0h1m4 0h1m1 0h6m-49 1h1m1 0h1m1 0h1m1 0h4m2 0h1m3 0h2m1 0h2m1 0h1m6 0h1m1 0h1m1 0h1m4 0h1m3 0h3m1 0h2m1 0h2m-50 1h1m2 0h2m7 0h8m1 0h1m3 0h2m2 0h2m2 0h2m4 0h2m2 0h2m1 0h6m-49 1h3m1 0h3m6 0h1m2 0h2m1 0h1m2 0h1m1 0h3m4 0h1m1 0h5m1 0h1m2 0h2m2 0h2m-50 1h2m1 0h1m3 0h3m2 0h4m1 0h1m1 0h1m1 0h1m3 0h1m2 0h2m1 0h1m1 0h1m1 0h1m3 0h3m4 0h5m-53 1h1m1 0h1m1 0h1m1 0h5m1 0h1m6 0h2m2 0h1m1 0h6m1 0h3m1 0h1m1 0h1m1 0h4m3 0h3m2 0h1m-51 1h1m6 0h2m1 0h2m1 0h2m1 0h3m1 0h3m4 0h1m1 0h1m2 0h4m3 0h1m1 0h1m1 0h2m1 0h1m2 0h1m-50 1h1m1 0h7m1 0h2m2 0h2m1 0h1m4 0h7m5 0h1m1 0h1m2 0h2m1 0h5m1 0h2m-51 1h4m3 0h1m2 0h1m1 0h1m1 0h5m1 0h1m2 0h1m3 0h1m3 0h2m1 0h1m1 0h2m1 0h1m2 0h2m3 0h3m1 0h1m-53 1h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h2m5 0h3m1 0h1m1 0h1m2 0h1m3 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h1m-49 1h5m3 0h3m4 0h1m2 0h1m2 0h1m1 0h2m3 0h1m1 0h1m2 0h4m1 0h1m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1m-53 1h1m2 0h7m1 0h2m1 0h3m1 0h1m2 0h1m1 0h6m1 0h4m7 0h2m1 0h5m1 0h1m-50 1h2m1 0h1m2 0h3m1 0h1m1 0h2m1 0h1m1 0h2m1 0h7m3 0h2m1 0h2m3 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m-52 1h1m1 0h1m1 0h2m3 0h1m3 0h1m1 0h2m2 0h2m2 0h6m4 0h3m2 0h2m1 0h1m5 0h1m1 0h1m-51 1h1m2 0h2m3 0h2m2 0h1m4 0h1m3 0h1m2 0h1m5 0h2m2 0h1m1 0h5m1 0h2m2 0h5m-50 1h1m2 0h4m1 0h2m1 0h1m1 0h4m1 0h1m1 0h2m3 0h2m2 0h1m6 0h4m2 0h2m4 0h2m-51 1h1m2 0h1m1 0h1m1 0h1m6 0h1m3 0h3m1 0h2m4 0h2m5 0h2m4 0h12m-52 1h2m1 0h9m1 0h3m1 0h1m2 0h4m1 0h1m2 0h1m1 0h2m1 0h4m4 0h1m2 0h1m5 0h1m-51 1h3m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h2m1 0h1m4 0h3m1 0h1m1 0h1m1 0h3m1 0h9m1 0h1m2 0h2m-49 1h1m1 0h2m1 0h4m2 0h1m1 0h4m3 0h3m7 0h1m1 0h2m4 0h1m2 0h2m3 0h1m1 0h1m-52 1h1m2 0h1m2 0h1m2 0h4m1 0h1m2 0h3m1 0h1m3 0h1m6 0h1m1 0h2m1 0h1m1 0h2m1 0h2m1 0h2m2 0h1m1 0h1m-53 1h2m2 0h1m1 0h2m5 0h6m1 0h1m1 0h4m8 0h4m3 0h2m3 0h2m1 0h1m1 0h2m-51 1h3m4 0h3m1 0h1m2 0h2m1 0h2m2 0h4m3 0h1m1 0h2m2 0h2m1 0h2m3 0h1m1 0h4m1 0h2m-53 1h1m4 0h2m1 0h3m2 0h2m3 0h3m2 0h1m1 0h1m1 0h3m1 0h4m2 0h3m3 0h1m2 0h4m-49 1h3m1 0h1m3 0h4m1 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h3m1 0h2m1 0h2m5 0h1m5 0h1m4 0h1m-53 1h2m1 0h5m1 0h3m1 0h6m1 0h1m2 0h1m2 0h3m1 0h2m1 0h2m5 0h1m2 0h1m1 0h1m6 0h1m-52 1h2m5 0h1m6 0h1m2 0h2m1 0h2m4 0h1m2 0h2m1 0h3m2 0h1m1 0h2m5 0h1m1 0h4m-50 1h1m2 0h1m7 0h1m1 0h1m1 0h1m3 0h1m1 0h6m1 0h1m2 0h2m2 0h1m1 0h1m1 0h9m1 0h1m-45 1h2m2 0h1m1 0h1m4 0h1m1 0h4m3 0h3m1 0h1m4 0h1m1 0h1m2 0h1m1 0h1m3 0h2m1 0h1m-52 1h7m1 0h1m2 0h2m3 0h1m2 0h1m1 0h4m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h7m1 0h1m1 0h2m1 0h2m-53 1h1m5 0h1m1 0h1m1 0h11m3 0h1m3 0h1m1 0h1m3 0h2m5 0h1m2 0h1m3 0h1m2 0h1m-52 1h1m1 0h3m1 0h1m3 0h1m2 0h1m2 0h2m1 0h2m1 0h1m1 0h5m2 0h1m3 0h2m1 0h2m2 0h1m1 0h5m2 0h1m-52 1h1m1 0h3m1 0h1m1 0h1m1 0h3m4 0h1m1 0h2m4 0h5m1 0h2m2 0h4m1 0h2m1 0h1m3 0h2m1 0h1m1 0h1m-53 1h1m1 0h3m1 0h1m1 0h4m3 0h1m1 0h1m1 0h1m2 0h1m2 0h4m1 0h2m1 0h1m2 0h2m8 0h2m2 0h1m-51 1h1m5 0h1m2 0h2m2 0h3m1 0h3m1 0h1m1 0h1m1 0h2m3 0h6m2 0h6m3 0h1m1 0h1m1 0h1m-52 1h7m1 0h1m1 0h1m1 0h2m7 0h1m4 0h1m4 0h2m2 0h1m1 0h3m1 0h2m3 0h2m3 0h1"/></svg>
 Escanéalo y guarda mi contacto</div></div>
- <nav class="f r4"><a href="#contacto">Escribirme</a><a href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer">Ver CV</a><a href="#contenido">Conocimientos</a><a href="#practicas">Prácticas</a></nav>
+ <nav class="f r4"><a href="#contacto">Escribirme</a><a href="CV_Alvaro_Garcia_Sanchez_2026.pdf" target="_blank" rel="noreferrer">Ver CV</a><a href="#contenido">Conocimientos</a><a href="#proyectos">Proyectos</a></nav>
  <button class="r5" id="escanear"><svg class="barras" viewBox="0 0 365 1" preserveAspectRatio="none" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 0h2v1h-2zM3 0h1v1h-1zM6 0h1v1h-1zM11 0h1v1h-1zM14 0h2v1h-2zM20 0h1v1h-1zM22 0h1v1h-1zM25 0h4v1h-4zM30 0h1v1h-1zM33 0h1v1h-1zM36 0h4v1h-4zM41 0h1v1h-1zM44 0h1v1h-1zM46 0h1v1h-1zM49 0h4v1h-4zM55 0h1v1h-1zM57 0h4v1h-4zM63 0h1v1h-1zM66 0h3v1h-3zM71 0h1v1h-1zM74 0h2v1h-2zM77 0h1v1h-1zM79 0h3v1h-3zM84 0h2v1h-2zM88 0h1v1h-1zM90 0h3v1h-3zM95 0h2v1h-2zM99 0h1v1h-1zM102 0h1v1h-1zM104 0h2v1h-2zM110 0h2v1h-2zM114 0h1v1h-1zM116 0h1v1h-1zM121 0h4v1h-4zM126 0h1v1h-1zM129 0h1v1h-1zM132 0h1v1h-1zM135 0h1v1h-1zM137 0h2v1h-2zM143 0h1v1h-1zM146 0h1v1h-1zM149 0h4v1h-4zM154 0h1v1h-1zM158 0h4v1h-4zM163 0h1v1h-1zM165 0h1v1h-1zM168 0h2v1h-2zM171 0h1v1h-1zM176 0h1v1h-1zM179 0h2v1h-2zM182 0h3v1h-3zM187 0h1v1h-1zM192 0h1v1h-1zM194 0h2v1h-2zM198 0h1v1h-1zM202 0h4v1h-4zM207 0h1v1h-1zM209 0h1v1h-1zM214 0h1v1h-1zM217 0h2v1h-2zM220 0h1v1h-1zM222 0h2v1h-2zM226 0h1v1h-1zM231 0h1v1h-1zM234 0h2v1h-2zM238 0h3v1h-3zM242 0h1v1h-1zM245 0h2v1h-2zM248 0h1v1h-1zM253 0h1v1h-1zM258 0h2v1h-2zM261 0h1v1h-1zM264 0h1v1h-1zM267 0h4v1h-4zM272 0h1v1h-1zM275 0h1v1h-1zM278 0h2v1h-2zM284 0h1v1h-1zM286 0h1v1h-1zM289 0h4v1h-4zM295 0h1v1h-1zM297 0h1v1h-1zM300 0h1v1h-1zM305 0h2v1h-2zM308 0h1v1h-1zM311 0h2v1h-2zM315 0h3v1h-3zM319 0h1v1h-1zM324 0h2v1h-2zM327 0h1v1h-1zM330 0h1v1h-1zM334 0h4v1h-4zM339 0h1v1h-1zM341 0h2v1h-2zM345 0h1v1h-1zM347 0h3v1h-3zM352 0h2v1h-2zM357 0h3v1h-3zM361 0h1v1h-1zM363 0h2v1h-2z"/></svg>Escanear el paquete y seguir el envío</button>
 </header></div></div>
 <main class="w">
@@ -157,7 +165,7 @@ Escanéalo y guarda mi contacto</div></div>
 </div>
 <div class="cintaT"></div><div class="paradas" role="tablist" aria-label="Paradas de mi recorrido"><button role="tab" id="t0" aria-controls="p0" aria-selected="true">Laboratorio de imagen</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false">Iluminación</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false">Amazon</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false">Rodaje de una serie</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false">ASIR</button><button role="tab" id="t5" aria-controls="p5" aria-selected="false">Tu empresa</button></div>
 <p class="baja" id="baja">Sigue bajando para mover el paquete</p></div></section>
-<section id="contenido" class="pc"><h2>Dentro del paquete</h2><p class="guia">Pulsa un área para ver las prácticas que he hecho de ella, y una práctica para leerla.</p>
+<section id="contenido" class="pc"><h2>Dentro del paquete</h2><p class="guia">Lo que sé y lo que estoy estudiando.</p>
 <div class="dentro"><div class="rack">
 <div class="u" data-tema=sistemas><b>Administración de sistemas</b><small>Linux (Debian, Ubuntu), Windows y máquinas virtuales.</small></div>
 <div class="u" data-tema=redes><b>Redes</b><small>Diseño lógico y físico de redes.</small></div>
@@ -165,7 +173,15 @@ Escanéalo y guarda mi contacto</div></div>
 <div class="u" data-tema=web><b>Web y bases de datos</b><small>HTML, CSS, JavaScript, Git, GitHub, SQL y MySQL.</small></div>
 <div class="u"><b>Cursos</b><small>Desarrollo web y programación en Udemy y DevTalles. Claude Code, previsto para Navidad de 2026.</small></div>
 <div class="u"><b>Idiomas</b><small>Español nativo, inglés B1 y japonés A2.</small></div>
-</div><div class="vent" id="practicas"><div class="tit"><div class="dir" id="dir" aria-live="polite">Prácticas de clase</div><button id="todas" hidden>Ver todas</button></div><div id="lista"></div></div></div></section>
+</div><div class="vent" id="practicas" hidden><div class="tit"><div class="dir" id="dir" aria-live="polite">Prácticas de clase</div><button id="todas" hidden>Ver todas</button></div><div id="lista"></div></div></div></section>
+<section id="proyectos" class="pc"><h2>Proyectos</h2><p class="guia">Elige uno y ábrelo en otra pestaña<span class="solopc">, o pruébalo aquí mismo</span>.</p>
+<div class="banco"><div class="rack">
+<button class="u" data-p="vitrina" data-url="https://alvarog-code.github.io/vitrina/" aria-pressed="true"><b>La Vitrina</b><small>Mis logros de Steam en un álbum de cromos. Los datos se actualizan solos cada 30 minutos.</small><small class="con">Hecho con API de Steam, GitHub Actions, Python y JavaScript.</small></button>
+<button class="u" data-p="estudio" data-url="https://alvarog-code.github.io/estudio-asir/" aria-pressed="false"><b>Estudio ASIR</b><small>Web para preparar los exámenes de 1º: ejercicios de redes que se corrigen solos y un router simulado.</small><small class="con">Hecho con HTML, CSS y JavaScript.</small></button>
+<button class="u" data-p="notas" data-url="notas-demo/" aria-pressed="false"><b>Mis notas</b><small>App para llevar tareas, exámenes y notas de clase. Esta es una demo con datos inventados.</small><small class="con">Hecho con React, TypeScript, Supabase y Netlify.</small></button>
+</div>
+<div class="monitor"><div class="pantalla" id="pantalla"><img id="foto" src="proyecto-vitrina.jpg" width="1008" height="640" alt="Portada de La Vitrina"></div>
+<div class="pie"><button id="probar">Probar aquí</button><a id="abrir" href="https://alvarog-code.github.io/vitrina/" target="_blank" rel="noreferrer">Abrir proyecto</a></div></div></div></section>
 <section id="contacto" class="pc"><div id="mostrador"><div class="cab"><div><h2>Abre un ticket</h2><p class="guia">Rellena tu nombre, elige el motivo y te dejo el correo escrito.</p></div><button id="cierra">Cerrar</button></div>
 <div class="ticket"><form id="form">
 <label>Tu nombre<input name="nombre" required maxlength="60" autocomplete="name"></label><label>Empresa o centro <small>(opcional)</small><input name="empresa" maxlength="80" autocomplete="organization"></label>
@@ -235,7 +251,18 @@ let pide=0;const pinta1=()=>{if(!pide)pide=requestAnimationFrame(()=>{pide=0;ava
 addEventListener("scroll",pinta1,{passive:true});addEventListener("resize",pinta1);ve(0);avanza();
 $("#escanear").onclick=e=>{const b=e.currentTarget;if(b.classList.contains("lee"))return;b.classList.add("lee");
  setTimeout(()=>{b.classList.remove("lee");$("#seguimiento").scrollIntoView()},quieto?0:950)};
-/* Conocimientos y prácticas */
+/* Proyectos: se ve la foto y solo se carga el proyecto al pulsar "Probar aquí" */
+const pant=$("#pantalla"),foto=$("#foto"),probar=$("#probar"),cargas=$$("[data-p]");let elegido=cargas[0];
+new ResizeObserver(()=>pant.style.setProperty("--z",pant.clientWidth/1008)).observe(pant);
+function para(){const f=pant.querySelector("iframe");if(f)f.remove();probar.textContent="Probar aquí"}
+function elige(b){para();elegido=b;const n=b.querySelector("b").textContent;cargas.forEach(x=>x.setAttribute("aria-pressed",x===b));
+ foto.src=`proyecto-${b.dataset.p}.jpg`;foto.alt="Portada de "+n;$("#abrir").href=b.dataset.url;
+ if(matchMedia("(max-width:820px)").matches)$(".monitor").scrollIntoView({block:"nearest",behavior:modo})}
+cargas.forEach(b=>b.onclick=()=>{if(b!==elegido)elige(b)});
+probar.onclick=()=>{if(pant.querySelector("iframe"))return para();
+ const f=document.createElement("iframe");f.src=elegido.dataset.url;f.title=elegido.querySelector("b").textContent;pant.append(f);probar.textContent="Cerrar la prueba"};
+/* Conocimientos y prácticas. Para volver a enseñar las prácticas de clase, pon true */
+const VER_PRACTICAS=false;
 const TEMAS={sistemas:["Sistemas",/windows|linux|debian|ubuntu|servidor|sistema operativo|virtual/],redes:["Redes",/\bred(es)?\b|cisco|router/],hardware:["Hardware",/hardware|componente|conector|usb/],web:["Web y bases de datos",/html|css|javascript|mysql|\bsql\b|\bweb\b|base de datos/]};
 const DOC='<svg viewBox="0 0 24 30" aria-hidden="true"><path d="M2 2h13l7 7v19H2z" fill="#fff" stroke="#1f55b5" stroke-width="2"/><path d="M15 2v7h7M6 15h12M6 19h12M6 23h8" fill="none" stroke="#1f55b5" stroke-width="2"/></svg>';
 const plano=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
@@ -247,7 +274,7 @@ function pinta(){const l=deTema(tema);
  $("#lista").innerHTML=l.map(p=>`<button class="alb" data-i="${docs.indexOf(p)}">${DOC}<b>${esc(p.titulo)}</b><small>${esc(p.descripcion)}</small><time>${fechaCorta(p.fecha)}</time></button>`).join("");$("#lista").scrollTop=0}
 $("#lista").onclick=e=>{const b=e.target.closest("[data-i]");if(b)abrirVisor(docs[+b.dataset.i])};
 $("#todas").onclick=()=>{tema="";pinta()};
-practicas().then(l=>{docs=l;
+if(VER_PRACTICAS)practicas().then(l=>{docs=l;$("#practicas").hidden=false;
  $$(".u[data-tema]").forEach(u=>{const n=deTema(u.dataset.tema).length;if(!n)return;
   const b=document.createElement("button");b.className="u";b.dataset.tema=u.dataset.tema;b.innerHTML=u.innerHTML+`<em>${n} ${n===1?"práctica":"prácticas"}</em>`;u.replaceWith(b);
   b.onclick=()=>{tema=tema===b.dataset.tema?"":b.dataset.tema;pinta();if(tema&&matchMedia("(max-width:820px)").matches)$(".vent").scrollIntoView()}});
@@ -275,5 +302,5 @@ $("#cierra").onclick=()=>caja.close();
 caja.addEventListener("pointerdown",e=>{const r=caja.getBoundingClientRect();if(e.target===caja&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))caja.close()});
 /* botón fijo: se esconde donde ya hay otro */
 const tapa=new Set(),ojo=new IntersectionObserver(l=>{l.forEach(x=>x.isIntersecting?tapa.add(x.target):tapa.delete(x.target));$("#flota").classList.toggle("fuera",tapa.size>0)});
-[$(".r4"),sitio,$("footer")].forEach(x=>ojo.observe(x));
+[$(".r4"),$(".monitor"),sitio,$("footer")].forEach(x=>ojo.observe(x));
 </script></body></html>

@@ -5,3 +5,7 @@
 !qr-code-github.png
 !CV_Alvaro_Garcia_Sanchez_2026.pdf
 !.gitignore
+# Sección Proyectos: capturas y demo de Mis notas
+!proyecto-*.jpg
+!notas-demo/
+!notas-demo/**

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Modo claro u oscuro antes de pintar (ver src/lib/tema.ts)
+      (function () {
+        var t; try { t = localStorage.getItem('notas-asir:tema') } catch (e) {}
+        var oscuro = t === 'oscuro' || (t !== 'claro' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.tema = oscuro ? 'oscuro' : 'claro'
+      })()
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Notas ASIR" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="robots" content="noindex" />
+    <title>Demo de Mis notas ASIR</title>
+    <script type="module" crossorigin src="./assets/index-Bx1JOm7Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C2Le-kX-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
